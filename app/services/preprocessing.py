@@ -21,7 +21,12 @@ import py_vncorenlp
 
 PROJECT_DIR = Path(__file__).resolve().parents[2]
 
-VNCORENLP_DIR = Path(r"E:\VnCoreNLP")
+VNCORENLP_DIR = Path(
+    os.environ.get(
+        "VNCORENLP_DIR",
+        r"E:\VnCoreNLP"
+    )
+).expanduser().resolve()
 
 _segmenter = None
 

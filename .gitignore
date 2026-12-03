@@ -110,3 +110,6 @@ dist/
 # Allow trained models through Git LFS
 !/models/machine_learning/*.joblib
 !/models/phobert/model.safetensors
+# Vim temporary files
+*.swp
+*.swo

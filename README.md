@@ -184,101 +184,110 @@ VietTopic-AI/
 └── test_system.py
 ```
 
+
 ## 11. Hướng dẫn cài đặt
 
 ### Yêu cầu môi trường
 
+- Windows 10 hoặc Windows 11.
 - Python 3.11.9.
 - Git.
+- Git LFS.
 - Java tương thích với VnCoreNLP.
-- VnCoreNLP và tài nguyên tách từ tiếng Việt.
-- Các mô hình AI đã huấn luyện.
+- Kết nối Internet để tải mã nguồn và thư viện.
 
-### Bước 1: Clone repository
+### Bước 1: Khởi tạo Git LFS
 
-```bash
-git clone https://github.com/NguyenThaiHao/VietTopic-AI.git
-cd VietTopic-AI
+```powershell
+git lfs install
 ```
 
-### Bước 2: Tạo môi trường ảo
+### Bước 2: Tải dự án từ GitHub
+
+```powershell
+git clone https://github.com/NguyenThaiHao/VietTopic-AI.git
+cd VietTopic-AI
+git lfs pull
+```
+
+Các mô hình Machine Learning và trọng số PhoBERT
+được lưu trữ bằng Git LFS.
+
+Người sử dụng không cần huấn luyện lại mô hình.
+
+### Bước 3: Tạo môi trường ảo
 
 ```powershell
 python -m venv .venv
 ```
 
-### Bước 3: Kích hoạt môi trường trên Windows
+### Bước 4: Kích hoạt môi trường ảo
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-### Bước 4: Cài đặt thư viện
+### Bước 5: Cài đặt thư viện
 
 ```powershell
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
+python -m pip check
 ```
 
 Danh sách thư viện được xuất từ môi trường phát triển
-trên Windows. Có thể cần điều chỉnh theo hệ điều hành
-và nguồn phân phối PyTorch.
+trên Windows và sử dụng PyTorch CPU.
 
-### Bước 5: Chuẩn bị mô hình AI
+### Bước 6: Chuẩn bị VnCoreNLP
 
-Các file trọng số mô hình và bộ dữ liệu dung lượng lớn
-chưa được lưu trực tiếp trong GitHub Repository.
+Kiểm tra Java:
 
-Cần bổ sung các file mô hình đã huấn luyện vào đúng thư mục.
-
-Machine Learning:
-
-```text
-models/machine_learning/
-├── tfidf_vectorizer.joblib
-├── label_encoder.joblib
-├── label_mapping.json
-├── multinomial_nb_best.joblib
-├── logistic_regression_best.joblib
-└── linear_svm_best.joblib
+```powershell
+java -version
 ```
 
-PhoBERT:
+Tải tài nguyên VnCoreNLP vào thư mục C:\VnCoreNLP:
 
-```text
-models/phobert/
-├── config.json
-├── model.safetensors
-├── tokenizer_config.json
-├── vocab.txt
-├── bpe.codes
-├── added_tokens.json
-├── deployment_config.json
-└── label_mapping.json
+```powershell
+New-Item -ItemType Directory -Force -Path C:\VnCoreNLP
+python -c "import py_vncorenlp; py_vncorenlp.download_model(save_dir=r'C:\VnCoreNLP')"
 ```
 
-Nguồn tải các mô hình sẽ được bổ sung sau.
+Thiết lập đường dẫn VnCoreNLP:
 
-### Bước 6: Cấu hình VnCoreNLP
-
-Cài đặt Java và chuẩn bị tài nguyên VnCoreNLP.
-
-Đường dẫn được sử dụng trong môi trường phát triển:
-
-```text
-E:\VnCoreNLP
+```powershell
+$env:VNCORENLP_DIR = "C:\VnCoreNLP"
 ```
 
-Nếu sử dụng đường dẫn khác, cần điều chỉnh cấu hình
-trong file:
+Có thể thay đổi đường dẫn tùy theo vị trí lưu
+VnCoreNLP trên máy tính.
 
-```text
-app/services/preprocessing.py
+Nên sử dụng đường dẫn không chứa dấu tiếng Việt.
+
+### Bước 7: Kiểm tra mô hình AI
+
+```powershell
+git lfs ls-files --size
+git lfs fsck
 ```
 
-### Bước 7: Khởi chạy website
+Hệ thống sử dụng 9 file mô hình được quản lý
+bằng Git LFS, bao gồm các mô hình baseline,
+mô hình tối ưu, TF-IDF, Label Encoder và PhoBERT.
 
-Sau khi đã chuẩn bị đầy đủ thư viện, mô hình và VnCoreNLP:
+### Bước 8: Kiểm thử hệ thống
+
+```powershell
+python test_system.py
+```
+
+Kết quả mong đợi:
+
+- Tổng số bài kiểm thử: 60.
+- Thành công: 60.
+- Thất bại: 0.
+
+### Bước 9: Khởi chạy website
 
 ```powershell
 python run.py
@@ -287,6 +296,19 @@ python run.py
 Truy cập website tại:
 
 http://127.0.0.1:5000
+
+### Lưu ý
+
+- Không cần huấn luyện lại các mô hình AI.
+- SQLite được khởi tạo tự động khi chạy hệ thống.
+- Website hỗ trợ dự đoán bằng CPU.
+- Không bắt buộc sử dụng GPU.
+- Bộ dữ liệu huấn luyện không được lưu trực tiếp
+  trong GitHub Repository.
+- Biến môi trường VNCORENLP_DIR cần được thiết lập
+  lại khi mở Terminal mới nếu chưa cấu hình cố định.
+- Khả năng cài đặt trên môi trường khác cần được
+  kiểm tra thực tế.
 
 ## 12. Các API chính
 
