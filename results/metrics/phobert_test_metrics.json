@@ -1,0 +1,12 @@
+{
+    "Model": "PhoBERT",
+    "Dataset": "Test",
+    "Samples": 46788,
+    "Loss": 0.6958035826683044,
+    "Accuracy": 0.9154484055740788,
+    "Precision_Macro": 0.899425573320516,
+    "Recall_Macro": 0.8766075434163516,
+    "F1_Macro": 0.8808175191211841,
+    "F1_Weighted": 0.9115073756195912,
+    "Evaluation_Time_Seconds": 434.82260727882385
+}

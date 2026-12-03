@@ -1,0 +1,48 @@
+{
+    "model_name": "vinai/phobert-base",
+    "model_directory": "models/phobert",
+    "num_classes": 10,
+    "max_length": 256,
+    "word_segmentation": "VnCoreNLP",
+    "padding": "dynamic",
+    "truncation": true,
+    "truncation_side": "right",
+    "language": "Vietnamese",
+    "task": "single_label_topic_classification",
+    "id2label": {
+        "0": "Chinh tri Xa hoi",
+        "1": "Doi song",
+        "2": "Khoa hoc",
+        "3": "Kinh doanh",
+        "4": "Phap luat",
+        "5": "Suc khoe",
+        "6": "The gioi",
+        "7": "The thao",
+        "8": "Van hoa",
+        "9": "Vi tinh"
+    },
+    "label2id": {
+        "Chinh tri Xa hoi": 0,
+        "Doi song": 1,
+        "Khoa hoc": 2,
+        "Kinh doanh": 3,
+        "Phap luat": 4,
+        "Suc khoe": 5,
+        "The gioi": 6,
+        "The thao": 7,
+        "Van hoa": 8,
+        "Vi tinh": 9
+    },
+    "vietnamese_labels": {
+        "Chinh tri Xa hoi": "Chính trị - Xã hội",
+        "Doi song": "Đời sống",
+        "Khoa hoc": "Khoa học",
+        "Kinh doanh": "Kinh doanh",
+        "Phap luat": "Pháp luật",
+        "Suc khoe": "Sức khỏe",
+        "The gioi": "Thế giới",
+        "The thao": "Thể thao",
+        "Van hoa": "Văn hóa",
+        "Vi tinh": "Vi tính"
+    }
+}

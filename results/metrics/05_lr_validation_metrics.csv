@@ -1,0 +1,2 @@
+﻿Model,Dataset,C,Solver,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Training_Time_Seconds,Prediction_Time_Seconds,Converged
+Logistic Regression,Validation,1.0,lbfgs,0.9224598930481284,0.9239890949552594,0.916572222016066,0.9199874117401775,0.9227448774212984,18.15679955482483,0.03803133964538574,True

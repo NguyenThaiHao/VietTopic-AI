@@ -1,0 +1,17 @@
+﻿File,Exists,Size_MB,Status,Path
+Test Dataset,True,408.7346,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\data\processed\test_segmented.csv
+TF-IDF Test,True,78.5146,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\data\processed\features\X_test_tfidf.npz
+Test Labels,True,0.3571,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\data\processed\features\y_test.npy
+Label Encoder,True,0.0006,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\models\machine_learning\label_encoder.joblib
+Label Mapping,True,0.0009,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\models\machine_learning\label_mapping.json
+TF-IDF Vectorizer,True,1.8188,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\models\machine_learning\tfidf_vectorizer.joblib
+Naive Bayes,True,7.6303,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\models\machine_learning\multinomial_nb_best.joblib
+Logistic Regression,True,1.9083,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\models\machine_learning\logistic_regression_best.joblib
+Linear SVM,True,3.8155,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\models\machine_learning\linear_svm_best.joblib
+ML Validation Metrics,True,0.0004,OK,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\results\metrics\14_ml_validation_comparison.csv
+PhoBERT Config,False,0.0,MISSING OR EMPTY,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\models\phobert\config.json
+PhoBERT Label Mapping,False,0.0,MISSING OR EMPTY,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\models\phobert\label_mapping.json
+PhoBERT Test Metrics,False,0.0,MISSING OR EMPTY,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\results\metrics\phobert_test_metrics.csv
+PhoBERT Test Predictions,False,0.0,MISSING OR EMPTY,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\results\metrics\phobert_test_predictions.csv
+PhoBERT Epoch Results,False,0.0,MISSING OR EMPTY,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\results\metrics\phobert_epoch_results.csv
+PhoBERT Classification Report,False,0.0,MISSING OR EMPTY,E:\Xây dựng mô hình phân loại chủ đề bài đăng mạng xã hội tiếng Việt ứng dụng PhoBERT và học máy\results\reports\phobert_test_classification_report.csv

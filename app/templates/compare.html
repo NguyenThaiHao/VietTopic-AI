@@ -1,0 +1,367 @@
+
+{% extends "base.html" %}
+
+{% block title %}So sánh mô hình{% endblock %}
+{% block breadcrumb %}So sánh mô hình{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1>So sánh mô hình AI</h1>
+    <p>
+        So sánh kết quả phân loại của PhoBERT
+        và ba mô hình học máy trên cùng một văn bản.
+    </p>
+</section>
+
+<!-- NHẬP VĂN BẢN -->
+
+<section class="card mb-3">
+
+    <div class="card-header">
+        <div>
+            <h2>
+                <i class="bi bi-diagram-3"></i>
+                Nội dung cần phân loại
+            </h2>
+            <p>
+                Một văn bản sẽ được xử lý lần lượt
+                bởi cả 4 mô hình AI.
+            </p>
+        </div>
+    </div>
+
+    <div class="card-body">
+
+        <form id="compare-form">
+
+            <div class="form-group">
+
+                <label class="form-label" for="compare-text">
+                    Nội dung bài đăng
+                </label>
+
+                <textarea
+                    id="compare-text"
+                    class="form-control"
+                    maxlength="20000"
+                    placeholder="Nhập nội dung tiếng Việt cần so sánh..."
+                    required
+                ></textarea>
+
+                <div class="form-hint">
+                    <span id="compare-count">0</span>
+                    / 20.000 ký tự
+                </div>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="form-label" for="compare-top-k">
+                    Số chủ đề hiển thị
+                </label>
+
+                <select id="compare-top-k" class="form-control">
+                    <option value="3">Top 3 chủ đề</option>
+                    <option value="5" selected>Top 5 chủ đề</option>
+                    <option value="10">Top 10 chủ đề</option>
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label class="checkbox-label">
+                    <input type="checkbox"
+                           id="compare-save"
+                           checked>
+                    Lưu kết quả vào lịch sử
+                </label>
+
+            </div>
+
+            <div class="button-group">
+
+                <button type="submit"
+                        class="btn btn-primary"
+                        id="compare-submit">
+                    <i class="bi bi-diagram-3"></i>
+                    So sánh 4 mô hình
+                </button>
+
+                <button type="button"
+                        class="btn btn-outline"
+                        id="compare-example">
+                    <i class="bi bi-file-text"></i>
+                    Văn bản mẫu
+                </button>
+
+                <button type="button"
+                        class="btn btn-outline"
+                        id="compare-clear">
+                    <i class="bi bi-eraser"></i>
+                    Xóa
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- TRẠNG THÁI BAN ĐẦU -->
+
+<section class="card" id="compare-empty">
+
+    <div class="empty-state">
+        <i class="bi bi-diagram-3"></i>
+        <h3>Chưa có kết quả so sánh</h3>
+        <p>
+            Nhập văn bản và nhấn So sánh 4 mô hình
+            để bắt đầu phân tích.
+        </p>
+    </div>
+
+</section>
+
+<!-- KẾT QUẢ SO SÁNH -->
+
+<div id="compare-result" class="hidden">
+
+    <!-- THỐNG KÊ TỔNG HỢP -->
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+
+            <div class="stat-card-top">
+                <div class="stat-icon icon-green">
+                    <i class="bi bi-check-circle"></i>
+                </div>
+            </div>
+
+            <div class="stat-value" id="compare-success">—</div>
+            <div class="stat-label">Mô hình xử lý thành công</div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-card-top">
+                <div class="stat-icon icon-blue">
+                    <i class="bi bi-layers"></i>
+                </div>
+            </div>
+
+            <div class="stat-value consensus-value"
+                 id="consensus-topic">—</div>
+
+            <div class="stat-label">Chủ đề đồng thuận</div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-card-top">
+                <div class="stat-icon icon-purple">
+                    <i class="bi bi-people"></i>
+                </div>
+            </div>
+
+            <div class="stat-value"
+                 id="consensus-percent">—</div>
+
+            <div class="stat-label">Tỷ lệ phiếu cao nhất</div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-card-top">
+                <div class="stat-icon icon-orange">
+                    <i class="bi bi-stopwatch"></i>
+                </div>
+            </div>
+
+            <div class="stat-value"
+                 id="compare-total-time">—</div>
+
+            <div class="stat-label">Tổng thời gian xử lý</div>
+
+        </div>
+
+    </section>
+
+    <!-- THÔNG TIN ĐỒNG THUẬN -->
+
+    <section class="card mb-3">
+
+        <div class="card-header">
+            <h2>
+                <i class="bi bi-info-circle"></i>
+                Phân tích mức đồng thuận
+            </h2>
+        </div>
+
+        <div class="card-body">
+
+            <p id="consensus-description"></p>
+
+            <div id="compare-history-notice"
+                 class="prediction-note"></div>
+
+            <div id="compare-errors"
+                 class="hidden mt-3"></div>
+
+        </div>
+
+    </section>
+
+    <!-- KẾT QUẢ TỪNG MÔ HÌNH -->
+
+    <section class="page-header">
+        <h1 style="font-size:20px;">
+            Kết quả từng mô hình
+        </h1>
+        <p>
+            Chủ đề, điểm dự đoán và thời gian xử lý.
+        </p>
+    </section>
+
+    <section class="compare-model-grid"
+             id="compare-model-results">
+    </section>
+
+    <!-- BIỂU ĐỒ -->
+
+    <section class="two-columns">
+
+        <div class="card">
+
+            <div class="card-header">
+                <div>
+                    <h2>So sánh thời gian xử lý</h2>
+                    <p>Đơn vị: giây</p>
+                </div>
+            </div>
+
+            <div class="card-body">
+
+                <div class="chart-container">
+                    <canvas id="compare-time-chart"></canvas>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-header">
+                <div>
+                    <h2>Phân bố phiếu dự đoán</h2>
+                    <p>Số mô hình dự đoán từng chủ đề.</p>
+                </div>
+            </div>
+
+            <div class="card-body">
+
+                <div class="chart-container">
+                    <canvas id="compare-vote-chart"></canvas>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BẢNG SO SÁNH -->
+
+    <section class="card mb-3">
+
+        <div class="card-header">
+
+            <div>
+                <h2>Bảng tổng hợp kết quả</h2>
+                <p>Đối chiếu kết quả của các mô hình.</p>
+            </div>
+
+            <button type="button"
+                    class="btn btn-outline btn-sm"
+                    id="compare-copy">
+                <i class="bi bi-copy"></i>
+                Sao chép
+            </button>
+
+        </div>
+
+        <div class="table-wrapper">
+
+            <table class="data-table">
+
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Mô hình</th>
+                        <th>Phương pháp</th>
+                        <th>Chủ đề</th>
+                        <th>Loại điểm</th>
+                        <th>Điểm dự đoán</th>
+                        <th>Thời gian</th>
+                    </tr>
+                </thead>
+
+                <tbody id="compare-table-body"></tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- LƯU Ý KHOA HỌC -->
+
+    <section class="card">
+
+        <div class="card-header">
+            <h2>Lưu ý khi so sánh mô hình</h2>
+        </div>
+
+        <div class="card-body">
+
+            <p class="text-muted">
+                Điểm quyết định của Linear SVM không phải
+                xác suất và không thể so sánh trực tiếp
+                với xác suất của các mô hình còn lại.
+                Mức đồng thuận không đồng nghĩa với độ
+                chính xác của kết quả.
+                Thời gian xử lý có thể bao gồm chi phí
+                khởi tạo mô hình và tiền xử lý văn bản.
+                Kết quả trên một văn bản không đủ để
+                kết luận mô hình nào có hiệu năng tốt nhất.
+            </p>
+
+            <p class="text-muted mt-3">
+                Các mô hình được huấn luyện và đánh giá
+                trên VNTC. Hiệu năng trên dữ liệu mạng xã hội
+                thực tế chưa được đánh giá độc lập.
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script src="{{ url_for('static', filename='js/compare.js') }}">
+</script>
+
+{% endblock %}

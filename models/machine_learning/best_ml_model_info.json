@@ -1,0 +1,16 @@
+{
+    "model_name": "Linear SVM",
+    "model_file": "linear_svm_best.joblib",
+    "selection_dataset": "Validation",
+    "selection_metric": "F1_Macro",
+    "accuracy": 0.9347890671420083,
+    "precision_macro": 0.9338416959730387,
+    "recall_macro": 0.9330157165276276,
+    "f1_macro": 0.9333307601578635,
+    "f1_weighted": 0.9347242773810657,
+    "num_classes": 10,
+    "num_features": 50000,
+    "train_samples": 26928,
+    "validation_samples": 6732,
+    "test_samples": 46788
+}

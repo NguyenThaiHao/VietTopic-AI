@@ -1,0 +1,13 @@
+{
+    "model_name": "vinai/phobert-base",
+    "best_checkpoint": "/kaggle/working/checkpoints/checkpoint-2526",
+    "best_validation_f1_macro": 0.9421433109165003,
+    "completed_epochs": 3.0,
+    "global_step": 2526,
+    "training_time_seconds": 2754.699949979782,
+    "training_time_minutes": 45.91166583299637,
+    "num_classes": 10,
+    "max_length": 256,
+    "random_state": 42,
+    "test_used": false
+}

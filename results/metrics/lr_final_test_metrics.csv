@@ -1,0 +1,2 @@
+﻿Model,Dataset,Samples,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Prediction_Time_Seconds,Correct_Predictions,Incorrect_Predictions
+Logistic Regression,Test,46788,0.9337009489612721,0.926156469477988,0.9110877619528953,0.9176073329618282,0.9331369451801111,0.27106170007027686,43686,3102

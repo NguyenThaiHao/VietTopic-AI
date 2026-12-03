@@ -1,0 +1,2 @@
+﻿Model,Dataset,Alpha,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted
+Multinomial Naive Bayes,Validation,0.01,0.8936423054070113,0.8912046910185536,0.8897147688465019,0.8902755680402665,0.8940537129408883

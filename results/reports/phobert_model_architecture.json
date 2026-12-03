@@ -1,0 +1,38 @@
+{
+    "model_name": "vinai/phobert-base",
+    "model_type": "roberta",
+    "num_labels": 10,
+    "max_length": 256,
+    "hidden_size": 768,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 12,
+    "vocab_size": 64000,
+    "total_parameters": 135005962,
+    "trainable_parameters": 135005962,
+    "random_state": 42,
+    "id2label": {
+        "0": "Chinh tri Xa hoi",
+        "1": "Doi song",
+        "2": "Khoa hoc",
+        "3": "Kinh doanh",
+        "4": "Phap luat",
+        "5": "Suc khoe",
+        "6": "The gioi",
+        "7": "The thao",
+        "8": "Van hoa",
+        "9": "Vi tinh"
+    },
+    "label2id": {
+        "Chinh tri Xa hoi": 0,
+        "Doi song": 1,
+        "Khoa hoc": 2,
+        "Kinh doanh": 3,
+        "Phap luat": 4,
+        "Suc khoe": 5,
+        "The gioi": 6,
+        "The thao": 7,
+        "Van hoa": 8,
+        "Vi tinh": 9
+    },
+    "status": "pretrained_not_finetuned"
+}

@@ -1,0 +1,2 @@
+﻿Model,Dataset,C,Loss,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Training_Time_Seconds,Prediction_Time_Seconds,Converged
+Linear SVM,Validation,1.0,squared_hinge,0.9347890671420083,0.9338416959730387,0.9330157165276276,0.9333307601578635,0.9347242773810657,5.312780857086182,0.046439170837402344,True

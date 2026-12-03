@@ -1,0 +1,3 @@
+﻿Dataset,Samples,Min_Tokens,Max_Tokens,Mean_Tokens,Median_Tokens,Num_Classes
+Train,26928,41,256,224.34956179441474,256.0,10
+Validation,6732,45,256,224.2776292335116,256.0,10

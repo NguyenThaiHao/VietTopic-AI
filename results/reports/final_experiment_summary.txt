@@ -1,0 +1,53 @@
+=================================================================
+BÁO CÁO TỔNG KẾT THỰC NGHIỆM
+=================================================================
+
+Bộ dữ liệu: VNTC 10 Topics
+Số mẫu Test: 46,788
+Số chủ đề: 10
+Số mô hình: 4
+
+KẾT QUẢ ĐÁNH GIÁ TRÊN TEST
+
+Mô hình: Logistic Regression
+Accuracy: 93.37%
+Macro Precision: 92.62%
+Macro Recall: 91.11%
+Macro F1: 91.76%
+Weighted F1: 93.31%
+
+Mô hình: Linear SVM
+Accuracy: 93.32%
+Macro Precision: 92.63%
+Macro Recall: 90.89%
+Macro F1: 91.59%
+Weighted F1: 93.23%
+
+Mô hình: Multinomial Naive Bayes
+Accuracy: 90.06%
+Macro Precision: 88.67%
+Macro Recall: 87.96%
+Macro F1: 88.28%
+Weighted F1: 90.09%
+
+Mô hình: PhoBERT
+Accuracy: 91.54%
+Macro Precision: 89.94%
+Macro Recall: 87.66%
+Macro F1: 88.08%
+Weighted F1: 91.15%
+
+=================================================================
+LỰA CHỌN MÔ HÌNH ỨNG VIÊN
+
+Mô hình: PhoBERT
+Tiêu chí lựa chọn: Macro F1 trên Validation
+Validation Macro F1: 94.21%
+Test Accuracy: 91.54%
+Test Macro F1: 88.08%
+
+HẠN CHẾ NGHIÊN CỨU
+VNTC là bộ dữ liệu bài báo tiếng Việt.
+Kết quả trên VNTC chưa chứng minh hiệu quả phân loại bài đăng mạng xã hội.
+Cần đánh giá bổ sung trên dữ liệu mạng xã hội được gán nhãn độc lập.
+=================================================================

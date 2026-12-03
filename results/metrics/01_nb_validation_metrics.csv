@@ -1,0 +1,2 @@
+﻿Model,Dataset,Alpha,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Training_Time_Seconds,Prediction_Time_Seconds
+Multinomial Naive Bayes,Validation,1.0,0.8773024361259656,0.8943331901048355,0.855547026792302,0.8686443023652446,0.8773205189667017,0.3771224021911621,0.07728219032287598

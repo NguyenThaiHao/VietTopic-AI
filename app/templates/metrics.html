@@ -1,0 +1,172 @@
+
+{% extends "base.html" %}
+{% block title %}Kết quả thực nghiệm{% endblock %}
+{% block breadcrumb %}Kết quả thực nghiệm{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>Kết quả thực nghiệm</h1>
+    <p>Đánh giá và so sánh hiệu suất các mô hình phân loại chủ đề tiếng Việt.</p>
+</section>
+
+<section class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-icon icon-blue">
+            <i class="bi bi-database"></i>
+        </div>
+        <div class="stat-value" id="metric-samples">—</div>
+        <div class="stat-label">Văn bản kiểm thử</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-purple">
+            <i class="bi bi-cpu"></i>
+        </div>
+        <div class="stat-value" id="metric-models">—</div>
+        <div class="stat-label">Mô hình đánh giá</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-green">
+            <i class="bi bi-bullseye"></i>
+        </div>
+        <div class="stat-value" id="metric-accuracy">—</div>
+        <div class="stat-label">Accuracy cao nhất</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-orange">
+            <i class="bi bi-graph-up"></i>
+        </div>
+        <div class="stat-value" id="metric-f1">—</div>
+        <div class="stat-label">F1 Macro cao nhất</div>
+    </div>
+</section>
+
+<section class="metrics-best">
+    <div>
+        <p>MO HINH CO F1 MACRO CAO NHAT</p>
+        <h2 id="metric-best-model">Đang tải...</h2>
+        <p id="metric-best-description"></p>
+    </div>
+    <i class="bi bi-trophy"></i>
+</section>
+
+<section class="card mb-3">
+    <div class="card-header">
+        <div>
+            <h2>Bảng so sánh kết quả thực nghiệm</h2>
+            <p>Xếp hạng theo F1 Macro trên tập Test.</p>
+        </div>
+        <button id="metric-refresh" class="btn btn-outline">
+            <i class="bi bi-arrow-clockwise"></i>
+            Làm mới
+        </button>
+    </div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Hạng</th>
+                    <th>Mô hình</th>
+                    <th>Accuracy</th>
+                    <th>Precision Macro</th>
+                    <th>Recall Macro</th>
+                    <th>F1 Macro</th>
+                    <th>F1 Weighted</th>
+                </tr>
+            </thead>
+            <tbody id="metric-table-body"></tbody>
+        </table>
+    </div>
+</section>
+
+<section class="statistics-grid">
+    <div class="card">
+        <div class="card-header">
+            <h2>So sánh các chỉ số đánh giá</h2>
+        </div>
+        <div class="card-body">
+            <div class="statistics-chart">
+                <canvas id="metric-performance-chart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <h2>So sánh F1 Macro</h2>
+        </div>
+        <div class="card-body">
+            <div class="statistics-chart">
+                <canvas id="metric-f1-chart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <h2>Số lượng dự đoán đúng và sai</h2>
+        </div>
+        <div class="card-body">
+            <div class="statistics-chart">
+                <canvas id="metric-count-chart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <h2>Tỷ lệ dự đoán sai</h2>
+        </div>
+        <div class="card-body">
+            <div class="statistics-chart">
+                <canvas id="metric-error-chart"></canvas>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>Chi tiết kết quả dự đoán</h2>
+    </div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Mô hình</th>
+                    <th>Tổng mẫu</th>
+                    <th>Dự đoán đúng</th>
+                    <th>Dự đoán sai</th>
+                    <th>Tỷ lệ sai</th>
+                </tr>
+            </thead>
+            <tbody id="metric-count-body"></tbody>
+        </table>
+    </div>
+</section>
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>Thông tin thực nghiệm</h2>
+    </div>
+    <div class="card-body">
+        <p><strong>Bộ dữ liệu:</strong> VNTC - 10 chủ đề.</p>
+        <p><strong>Tập đánh giá:</strong> Test sau tiền xử lý và loại bỏ trùng lặp.</p>
+        <p><strong>Số mẫu:</strong> <span id="metric-dataset-size">—</span></p>
+        <p><strong>Nguồn kết quả:</strong> <span id="metric-source">—</span></p>
+        <p class="prediction-note">
+            Kết quả được đánh giá trên dữ liệu tin tức VNTC,
+            chưa đại diện cho độ chính xác trên bài đăng
+            mạng xã hội thực tế.
+        </p>
+        <p id="metric-status"></p>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/metrics.js') }}"></script>
+{% endblock %}

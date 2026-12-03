@@ -1,0 +1,523 @@
+
+{% extends "base.html" %}
+{% block title %}Giới thiệu đề tài{% endblock %}
+{% block breadcrumb %}Giới thiệu đề tài{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1>Giới thiệu đề tài</h1>
+    <p>Thông tin nghiên cứu và công nghệ xây dựng hệ thống VietTopic AI.</p>
+</section>
+
+<section class="about-hero">
+    <div class="about-hero-content">
+        <span class="about-tag">
+            <i class="bi bi-mortarboard"></i>
+            ĐỒ ÁN 2 - CÔNG NGHỆ THÔNG TIN
+        </span>
+
+        <h1>
+            Xây dựng mô hình phân loại chủ đề bài đăng
+            mạng xã hội tiếng Việt ứng dụng PhoBERT
+            và học máy
+        </h1>
+
+        <p>
+            VietTopic AI - Vietnamese Topic Classification
+        </p>
+
+        <p>
+            Hệ thống ứng dụng xử lý ngôn ngữ tự nhiên
+            và trí tuệ nhân tạo để tự động xác định
+            chủ đề của văn bản tiếng Việt.
+        </p>
+    </div>
+
+    <i class="bi bi-cpu about-hero-icon"></i>
+</section>
+
+<!-- THÔNG TIN TỔNG QUAN -->
+
+<section class="stats-grid">
+
+    <div class="stat-card">
+        <div class="stat-icon icon-blue">
+            <i class="bi bi-database"></i>
+        </div>
+        <div class="stat-value">80.448</div>
+        <div class="stat-label">Văn bản sau làm sạch</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-purple">
+            <i class="bi bi-layers"></i>
+        </div>
+        <div class="stat-value">10</div>
+        <div class="stat-label">Nhóm chủ đề</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-green">
+            <i class="bi bi-cpu"></i>
+        </div>
+        <div class="stat-value">4</div>
+        <div class="stat-label">Mô hình AI</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-orange">
+            <i class="bi bi-bullseye"></i>
+        </div>
+        <div class="stat-value" id="about-accuracy">—</div>
+        <div class="stat-label">Accuracy Test cao nhất</div>
+    </div>
+
+</section>
+
+<!-- MỤC TIÊU -->
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-bullseye"></i>
+            Mục tiêu nghiên cứu
+        </h2>
+    </div>
+
+    <div class="card-body about-text">
+        <p>
+            Xây dựng hệ thống có khả năng tự động
+            phân loại chủ đề văn bản tiếng Việt,
+            hướng đến ứng dụng cho bài đăng mạng xã hội.
+        </p>
+
+        <ul class="about-list">
+            <li>
+                Nghiên cứu các phương pháp xử lý
+                ngôn ngữ tự nhiên tiếng Việt.
+            </li>
+            <li>
+                Thu thập, làm sạch và tiền xử lý dữ liệu.
+            </li>
+            <li>
+                Xây dựng mô hình học máy sử dụng TF-IDF.
+            </li>
+            <li>
+                Fine-tuning mô hình ngôn ngữ PhoBERT.
+            </li>
+            <li>
+                Đánh giá và so sánh hiệu suất
+                giữa các mô hình.
+            </li>
+            <li>
+                Xây dựng website tích hợp các mô hình AI.
+            </li>
+            <li>
+                Hỗ trợ phân loại, so sánh, lưu trữ
+                và thống kê kết quả.
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- BỘ DỮ LIỆU -->
+
+<section class="card mt-3">
+    <div class="card-header">
+        <div>
+            <h2>
+                <i class="bi bi-database"></i>
+                Bộ dữ liệu nghiên cứu
+            </h2>
+            <p>Vietnamese News Topic Classification - VNTC</p>
+        </div>
+    </div>
+
+    <div class="card-body about-text">
+
+        <p>
+            VNTC là bộ dữ liệu văn bản tin tức tiếng Việt
+            được phân loại thành 10 nhóm chủ đề.
+            Dữ liệu được làm sạch, loại bỏ trùng lặp
+            và chia thành các tập huấn luyện,
+            xác thực và kiểm thử.
+        </p>
+
+        <div class="about-dataset-grid">
+
+            <div class="about-dataset-item">
+                <span>Tập huấn luyện</span>
+                <strong>26.928</strong>
+                <small>Training Set</small>
+            </div>
+
+            <div class="about-dataset-item">
+                <span>Tập xác thực</span>
+                <strong>6.732</strong>
+                <small>Validation Set</small>
+            </div>
+
+            <div class="about-dataset-item">
+                <span>Tập kiểm thử</span>
+                <strong>46.788</strong>
+                <small>Testing Set</small>
+            </div>
+
+        </div>
+
+        <p>
+            <strong>Tổng số văn bản:</strong> 80.448
+        </p>
+
+        <a href="https://www.kaggle.com/datasets/trankhanhquynh/vntc-10topics-1-1"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-outline">
+            <i class="bi bi-box-arrow-up-right"></i>
+            Xem bộ dữ liệu trên Kaggle
+        </a>
+
+    </div>
+</section>
+
+<!-- CÁC CHỦ ĐỀ -->
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-tags"></i>
+            10 nhóm chủ đề phân loại
+        </h2>
+    </div>
+
+    <div class="card-body">
+        <div class="about-topic-grid">
+
+            {% set topics = [
+                ('bank', 'Chính trị - Xã hội'),
+                ('people', 'Đời sống'),
+                ('lightbulb', 'Khoa học'),
+                ('graph-up-arrow', 'Kinh doanh'),
+                ('shield-check', 'Pháp luật'),
+                ('heart-pulse', 'Sức khỏe'),
+                ('globe', 'Thế giới'),
+                ('trophy', 'Thể thao'),
+                ('palette', 'Văn hóa'),
+                ('pc-display', 'Vi tính')
+            ] %}
+
+            {% for icon, topic in topics %}
+            <div class="about-topic-item">
+                <i class="bi bi-{{ icon }}"></i>
+                <span>{{ topic }}</span>
+            </div>
+            {% endfor %}
+
+        </div>
+    </div>
+</section>
+
+<!-- MÔ HÌNH AI -->
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-cpu"></i>
+            Các mô hình trí tuệ nhân tạo
+        </h2>
+    </div>
+
+    <div class="card-body">
+        <div class="about-model-grid">
+
+            <article class="about-model-item">
+                <span class="about-model-tag">Machine Learning</span>
+                <h3>Multinomial Naive Bayes</h3>
+                <p>
+                    Thuật toán phân loại dựa trên
+                    định lý Bayes, sử dụng đặc trưng TF-IDF.
+                </p>
+            </article>
+
+            <article class="about-model-item">
+                <span class="about-model-tag">Machine Learning</span>
+                <h3>Logistic Regression</h3>
+                <p>
+                    Mô hình hồi quy Logistic được sử dụng
+                    để phân loại văn bản đa lớp.
+                </p>
+            </article>
+
+            <article class="about-model-item">
+                <span class="about-model-tag">Machine Learning</span>
+                <h3>Linear SVM</h3>
+                <p>
+                    Máy vector hỗ trợ tuyến tính,
+                    phù hợp với dữ liệu văn bản
+                    có số chiều đặc trưng lớn.
+                </p>
+            </article>
+
+            <article class="about-model-item">
+                <span class="about-model-tag deep-learning">
+                    Deep Learning
+                </span>
+                <h3>PhoBERT</h3>
+                <p>
+                    Mô hình ngôn ngữ tiền huấn luyện
+                    dành cho tiếng Việt, được fine-tuning
+                    cho bài toán phân loại 10 chủ đề.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- QUY TRÌNH XỬ LÝ -->
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-diagram-3"></i>
+            Quy trình hoạt động của hệ thống
+        </h2>
+    </div>
+
+    <div class="card-body">
+
+        <div class="about-flow-step">
+            <span>01</span>
+            <div>
+                <h3>Nhập dữ liệu</h3>
+                <p>Người dùng nhập văn bản tiếng Việt.</p>
+            </div>
+        </div>
+
+        <div class="about-flow-arrow">
+            <i class="bi bi-arrow-down"></i>
+        </div>
+
+        <div class="about-flow-step">
+            <span>02</span>
+            <div>
+                <h3>Tiền xử lý văn bản</h3>
+                <p>Làm sạch, chuẩn hóa và tách từ bằng VnCoreNLP.</p>
+            </div>
+        </div>
+
+        <div class="about-flow-arrow">
+            <i class="bi bi-arrow-down"></i>
+        </div>
+
+        <div class="about-model-grid">
+
+            <div class="about-flow-step">
+                <span>03A</span>
+                <div>
+                    <h3>TF-IDF</h3>
+                    <p>
+                        Trích xuất đặc trưng cho
+                        các mô hình học máy.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-flow-step">
+                <span>03B</span>
+                <div>
+                    <h3>PhoBERT Tokenizer</h3>
+                    <p>
+                        Mã hóa văn bản thành các token
+                        đầu vào của PhoBERT.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="about-flow-arrow">
+            <i class="bi bi-arrow-down"></i>
+        </div>
+
+        <div class="about-flow-step">
+            <span>04</span>
+            <div>
+                <h3>Dự đoán chủ đề</h3>
+                <p>Mô hình AI xác định chủ đề phù hợp.</p>
+            </div>
+        </div>
+
+        <div class="about-flow-arrow">
+            <i class="bi bi-arrow-down"></i>
+        </div>
+
+        <div class="about-flow-step">
+            <span>05</span>
+            <div>
+                <h3>Hiển thị kết quả</h3>
+                <p>
+                    Chủ đề dự đoán, điểm mô hình,
+                    Top K và thời gian xử lý.
+                </p>
+            </div>
+        </div>
+
+        <div class="about-flow-arrow">
+            <i class="bi bi-arrow-down"></i>
+        </div>
+
+        <div class="about-flow-step">
+            <span>06</span>
+            <div>
+                <h3>Lưu trữ và thống kê</h3>
+                <p>
+                    Lưu kết quả vào SQLite nếu người dùng
+                    bật chức năng lưu lịch sử.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CÔNG NGHỆ -->
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-code-slash"></i>
+            Công nghệ sử dụng
+        </h2>
+    </div>
+
+    <div class="card-body">
+        <div class="about-tech-grid">
+
+            {% set technologies = [
+                ('Python', 'Ngôn ngữ lập trình'),
+                ('Flask', 'Backend Web Framework'),
+                ('SQLite', 'Cơ sở dữ liệu'),
+                ('Scikit-learn', 'Machine Learning'),
+                ('PyTorch', 'Deep Learning'),
+                ('Transformers', 'Mô hình ngôn ngữ'),
+                ('PhoBERT', 'Xử lý tiếng Việt'),
+                ('VnCoreNLP', 'Tách từ tiếng Việt'),
+                ('HTML5', 'Cấu trúc giao diện'),
+                ('CSS3', 'Thiết kế giao diện'),
+                ('JavaScript', 'Xử lý tương tác'),
+                ('Chart.js', 'Biểu đồ trực quan'),
+                ('Kaggle', 'Huấn luyện mô hình'),
+                ('VS Code', 'Môi trường phát triển')
+            ] %}
+
+            {% for name, description in technologies %}
+            <div class="about-tech-item">
+                <i class="bi bi-code-square"></i>
+                <strong>{{ name }}</strong>
+                <small>{{ description }}</small>
+            </div>
+            {% endfor %}
+
+        </div>
+    </div>
+</section>
+
+<!-- KẾT QUẢ NGHIÊN CỨU -->
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-bar-chart"></i>
+            Kết quả nghiên cứu
+        </h2>
+    </div>
+
+    <div class="card-body about-text">
+        <p id="about-best-result">
+            Đang tải kết quả thực nghiệm...
+        </p>
+
+        <p>
+            Các mô hình được đánh giá thông qua Accuracy,
+            Precision Macro, Recall Macro, F1 Macro
+            và F1 Weighted.
+        </p>
+
+        <a href="/metrics" class="btn btn-primary">
+            <i class="bi bi-graph-up"></i>
+            Xem kết quả thực nghiệm
+        </a>
+    </div>
+</section>
+
+<!-- HẠN CHẾ -->
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-exclamation-circle"></i>
+            Hạn chế và hướng phát triển
+        </h2>
+    </div>
+
+    <div class="card-body about-text">
+
+        <h3>Hạn chế hiện tại</h3>
+
+        <ul class="about-list">
+            <li>
+                Bộ dữ liệu huấn luyện và đánh giá chính
+                là dữ liệu tin tức VNTC.
+            </li>
+            <li>
+                Chưa có kết quả đánh giá độc lập đầy đủ
+                trên bài đăng mạng xã hội thực tế.
+            </li>
+            <li>
+                Hệ thống hiện chỉ hỗ trợ 10 nhóm chủ đề.
+            </li>
+            <li>
+                Văn bản ngắn, tiếng lóng, từ viết tắt
+                hoặc nội dung đa chủ đề có thể
+                gây nhầm lẫn khi phân loại.
+            </li>
+        </ul>
+
+        <h3>Hướng phát triển</h3>
+
+        <ul class="about-list">
+            <li>
+                Bổ sung dữ liệu mạng xã hội tiếng Việt
+                được gán nhãn và kiểm chứng.
+            </li>
+            <li>
+                Cải thiện tiền xử lý tiếng lóng
+                và từ viết tắt.
+            </li>
+            <li>
+                Tối ưu tham số và hiệu suất của PhoBERT.
+            </li>
+            <li>
+                Nghiên cứu phân loại đa nhãn.
+            </li>
+            <li>
+                Triển khai hệ thống trên môi trường trực tuyến.
+            </li>
+        </ul>
+
+    </div>
+</section>
+
+<footer class="about-footer">
+    <strong>VietTopic AI</strong>
+    <p>Vietnamese Topic Classification System</p>
+    <p>Đồ án 2 - Ngành Công nghệ thông tin - 2026</p>
+</footer>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/about.js') }}"></script>
+{% endblock %}

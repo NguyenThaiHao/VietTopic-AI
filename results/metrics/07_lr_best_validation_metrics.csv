@@ -1,0 +1,2 @@
+﻿Model,Dataset,C,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted
+Logistic Regression,Validation,10.0,0.9321152703505645,0.9308951224783787,0.928819893030185,0.9297806406319818,0.9322068808216848

@@ -1,0 +1,2 @@
+﻿Model,Dataset,Samples,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Correct_Predictions,Incorrect_Predictions
+PhoBERT,Test,46788,0.9154484055740788,0.899425573320516,0.8766075434163516,0.8808175191211841,0.9115073756195912,42832,3956

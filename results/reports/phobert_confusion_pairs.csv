@@ -1,0 +1,89 @@
+﻿Actual_Topic,Predicted_Topic,Count,Rate_Percent
+Đời sống,Chính trị - Xã hội,362,19.29637526652452
+Đời sống,Văn hóa,322,17.16417910447761
+Kinh doanh,Chính trị - Xã hội,239,5.011532816104005
+Chính trị - Xã hội,Pháp luật,187,2.584300718629077
+Pháp luật,Chính trị - Xã hội,171,4.678522571819426
+Chính trị - Xã hội,Kinh doanh,171,2.36318407960199
+Kinh doanh,Vi tính,145,3.0404697001467813
+Đời sống,Sức khỏe,121,6.449893390191898
+Chính trị - Xã hội,Sức khỏe,120,1.658374792703151
+Đời sống,Khoa học,120,6.396588486140725
+Khoa học,Sức khỏe,110,6.004366812227074
+Văn hóa,Chính trị - Xã hội,98,1.872730747181349
+Đời sống,Thế giới,95,5.063965884861407
+Chính trị - Xã hội,Văn hóa,76,1.0503040353786623
+Thế giới,Kinh doanh,74,1.1244491718583802
+Sức khỏe,Khoa học,67,1.282542113323124
+Thế giới,Văn hóa,59,0.8965202856708707
+Chính trị - Xã hội,Vi tính,58,0.8015478164731896
+Khoa học,Chính trị - Xã hội,58,3.1659388646288207
+Thế giới,Khoa học,54,0.8205439902750342
+Chính trị - Xã hội,Thế giới,52,0.7186290768380321
+Vi tính,Khoa học,50,1.157139551029854
+Thế giới,Chính trị - Xã hội,48,0.7293724358000303
+Thế giới,Sức khỏe,48,0.7293724358000303
+Chính trị - Xã hội,Khoa học,46,0.6357103372028745
+Chính trị - Xã hội,Đời sống,45,0.6218905472636816
+Sức khỏe,Chính trị - Xã hội,43,0.8231240428790199
+Khoa học,Thế giới,40,2.1834061135371177
+Kinh doanh,Pháp luật,40,0.8387502621094569
+Văn hóa,Thế giới,39,0.7452703993884962
+Pháp luật,Kinh doanh,36,0.9849521203830369
+Thế giới,Vi tính,36,0.5470293268500228
+Văn hóa,Đời sống,35,0.6688324097076247
+Đời sống,Kinh doanh,35,1.8656716417910446
+Thế giới,Thể thao,33,0.5014435496125209
+Khoa học,Vi tính,32,1.7467248908296942
+Kinh doanh,Khoa học,31,0.6500314531348291
+Kinh doanh,Thế giới,31,0.6500314531348291
+Đời sống,Vi tính,30,1.5991471215351813
+Sức khỏe,Đời sống,30,0.5742725880551302
+Vi tính,Chính trị - Xã hội,30,0.6942837306179125
+Đời sống,Pháp luật,29,1.5458422174840085
+Khoa học,Đời sống,28,1.5283842794759825
+Khoa học,Văn hóa,25,1.3646288209606987
+Vi tính,Kinh doanh,24,0.55542698449433
+Đời sống,Thể thao,22,1.1727078891257996
+Thể thao,Văn hóa,17,0.28048176868503544
+Thể thao,Chính trị - Xã hội,16,0.2639828411153275
+Chính trị - Xã hội,Thể thao,15,0.20729684908789386
+Văn hóa,Khoa học,14,0.26753296388304987
+Kinh doanh,Sức khỏe,14,0.2935625917383099
+Vi tính,Văn hóa,12,0.277713492247165
+Văn hóa,Thể thao,12,0.22931396904261417
+Sức khỏe,Thế giới,12,0.22970903522205208
+Vi tính,Thế giới,12,0.277713492247165
+Khoa học,Kinh doanh,11,0.6004366812227074
+Pháp luật,Đời sống,11,0.3009575923392613
+Thế giới,Đời sống,11,0.1671478498708403
+Kinh doanh,Đời sống,11,0.23065632208010065
+Sức khỏe,Pháp luật,9,0.17228177641653905
+Thế giới,Pháp luật,8,0.1215620726333384
+Văn hóa,Pháp luật,8,0.15287597936174277
+Pháp luật,Văn hóa,8,0.2188782489740082
+Thể thao,Đời sống,7,0.11549249298795577
+Sức khỏe,Kinh doanh,7,0.1339969372128637
+Kinh doanh,Văn hóa,7,0.14678129586915495
+Văn hóa,Vi tính,7,0.13376648194152493
+Văn hóa,Kinh doanh,6,0.11465698452130708
+Khoa học,Thể thao,6,0.32751091703056767
+Vi tính,Sức khỏe,6,0.1388567461235825
+Sức khỏe,Thể thao,6,0.11485451761102604
+Sức khỏe,Vi tính,6,0.11485451761102604
+Pháp luật,Sức khỏe,5,0.13679890560875513
+Pháp luật,Vi tính,5,0.13679890560875513
+Vi tính,Đời sống,5,0.11571395510298543
+Thể thao,Pháp luật,5,0.08249463784853985
+Thể thao,Khoa học,4,0.06599571027883187
+Sức khỏe,Văn hóa,4,0.0765696784073507
+Pháp luật,Thể thao,4,0.1094391244870041
+Kinh doanh,Thể thao,4,0.0838750262109457
+Vi tính,Pháp luật,4,0.09257116408238834
+Thể thao,Sức khỏe,3,0.0494967827091239
+Khoa học,Pháp luật,2,0.10917030567685589
+Vi tính,Thể thao,2,0.04628558204119417
+Thể thao,Thế giới,2,0.03299785513941594
+Pháp luật,Thế giới,1,0.027359781121751026
+Thể thao,Kinh doanh,1,0.01649892756970797
+Văn hóa,Sức khỏe,1,0.019109497420217846

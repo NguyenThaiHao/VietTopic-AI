@@ -1,0 +1,2 @@
+﻿train_runtime,train_samples_per_second,train_steps_per_second,total_flos,train_loss,epoch,training_time_seconds,training_time_minutes,train_samples
+2754.2777,29.33,0.917,1.0628345114247168e+16,1.3630840593354625,3.0,2754.699949979782,45.91166583299637,26928

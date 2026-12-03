@@ -1,0 +1,372 @@
+
+{% extends "base.html" %}
+
+{% block title %}Phân loại văn bản{% endblock %}
+{% block breadcrumb %}Phân loại văn bản{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1>Phân loại văn bản</h1>
+    <p>
+        Phân tích và xác định chủ đề bài đăng tiếng Việt
+        bằng PhoBERT và học máy.
+    </p>
+</section>
+
+<section class="two-columns prediction-layout">
+
+    <!-- NHẬP VĂN BẢN -->
+
+    <div class="card">
+
+        <div class="card-header">
+            <div>
+                <h2>
+                    <i class="bi bi-file-earmark-text"></i>
+                    Nội dung phân loại
+                </h2>
+                <p>Nhập văn bản và lựa chọn mô hình AI.</p>
+            </div>
+        </div>
+
+        <div class="card-body">
+
+            <form id="predict-form">
+
+                <div class="form-group">
+
+                    <label class="form-label" for="predict-text">
+                        Nội dung bài đăng
+                    </label>
+
+                    <textarea
+                        id="predict-text"
+                        class="form-control prediction-textarea"
+                        maxlength="20000"
+                        placeholder="Nhập hoặc dán nội dung bài đăng mạng xã hội tiếng Việt..."
+                        required
+                    ></textarea>
+
+                    <div class="prediction-counter">
+                        <span>
+                            <strong id="predict-char-count">0</strong>
+                            / 20.000 ký tự
+                        </span>
+
+                        <span>
+                            <strong id="predict-word-count">0</strong>
+                            từ (ước tính)
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label class="form-label" for="predict-model">
+                        Mô hình phân loại
+                    </label>
+
+                    <select id="predict-model" class="form-control">
+
+                        <option value="linear_svm">
+                            Linear SVM
+                        </option>
+
+                        <option value="logistic_regression">
+                            Logistic Regression
+                        </option>
+
+                        <option value="naive_bayes">
+                            Multinomial Naive Bayes
+                        </option>
+
+                        <option value="phobert">
+                            PhoBERT
+                        </option>
+
+                    </select>
+
+                    <div id="model-description"
+                         class="model-description">
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label class="form-label" for="predict-top-k">
+                        Số chủ đề dự đoán hiển thị
+                    </label>
+
+                    <select id="predict-top-k" class="form-control">
+                        <option value="3">Top 3 chủ đề</option>
+                        <option value="5" selected>Top 5 chủ đề</option>
+                        <option value="10">Top 10 chủ đề</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label class="checkbox-label">
+                        <input type="checkbox"
+                               id="predict-save"
+                               checked>
+                        Lưu kết quả vào lịch sử
+                    </label>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button type="submit"
+                            id="predict-submit"
+                            class="btn btn-primary">
+                        <i class="bi bi-stars"></i>
+                        Phân loại chủ đề
+                    </button>
+
+                    <button type="button"
+                            id="predict-example"
+                            class="btn btn-outline">
+                        <i class="bi bi-file-text"></i>
+                        Văn bản mẫu
+                    </button>
+
+                    <button type="button"
+                            id="predict-clear"
+                            class="btn btn-outline">
+                        <i class="bi bi-eraser"></i>
+                        Xóa
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- KẾT QUẢ -->
+
+    <div class="card">
+
+        <div class="card-header">
+
+            <div>
+                <h2>
+                    <i class="bi bi-clipboard-data"></i>
+                    Kết quả phân loại
+                </h2>
+                <p>Kết quả dự đoán từ mô hình đã chọn.</p>
+            </div>
+
+            <button id="copy-result"
+                    class="btn btn-outline btn-sm hidden">
+                <i class="bi bi-copy"></i>
+                Sao chép
+            </button>
+
+        </div>
+
+        <div class="card-body">
+
+            <div id="prediction-empty" class="empty-state">
+
+                <i class="bi bi-cpu"></i>
+
+                <h3>Chưa có kết quả phân loại</h3>
+
+                <p>
+                    Nhập văn bản và nhấn nút phân loại
+                    để xem kết quả.
+                </p>
+
+            </div>
+
+            <div id="prediction-result" class="hidden">
+
+                <div class="prediction-highlight">
+
+                    <p>Chủ đề dự đoán</p>
+
+                    <h2 id="prediction-topic">—</h2>
+
+                    <span id="prediction-model-name"
+                          class="badge badge-blue">
+                    </span>
+
+                </div>
+
+                <div class="prediction-info-grid">
+
+                    <div class="prediction-info-item">
+
+                        <span id="prediction-score-label">
+                            Điểm dự đoán
+                        </span>
+
+                        <strong id="prediction-score">—</strong>
+
+                    </div>
+
+                    <div class="prediction-info-item">
+                        <span>Thời gian xử lý</span>
+                        <strong id="prediction-time">—</strong>
+                    </div>
+
+                    <div class="prediction-info-item">
+                        <span>Số ký tự</span>
+                        <strong id="prediction-characters">—</strong>
+                    </div>
+
+                    <div class="prediction-info-item">
+                        <span>Số từ sau tiền xử lý</span>
+                        <strong id="prediction-words">—</strong>
+                    </div>
+
+                    <div class="prediction-info-item hidden"
+                         id="token-info">
+
+                        <span>Số token PhoBERT</span>
+
+                        <strong id="prediction-tokens">—</strong>
+
+                    </div>
+
+                    <div class="prediction-info-item hidden"
+                         id="device-info">
+
+                        <span>Thiết bị xử lý</span>
+
+                        <strong id="prediction-device">—</strong>
+
+                    </div>
+
+                </div>
+
+                <h3 class="prediction-section-title"
+                    id="top-results-title">
+                    Top 5 chủ đề dự đoán
+                </h3>
+
+                <div id="prediction-top-results"></div>
+
+                <div id="score-explanation"
+                     class="prediction-note">
+                </div>
+
+                <div id="history-notice"
+                     class="prediction-note">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TIỀN XỬ LÝ VĂN BẢN -->
+
+<section class="card hidden" id="preprocessing-section">
+
+    <div class="card-header">
+
+        <div>
+            <h2>
+                <i class="bi bi-braces"></i>
+                Phân tích tiền xử lý văn bản
+            </h2>
+
+            <p>
+                Hiển thị các bước xử lý dữ liệu
+                trước khi đưa vào mô hình AI.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="card-body">
+
+        <div class="preprocessing-step">
+
+            <h3>
+                <span class="step-number">1</span>
+                Văn bản gốc
+            </h3>
+
+            <div id="original-text"
+                 class="preprocessing-text">
+            </div>
+
+        </div>
+
+        <div class="preprocessing-step">
+
+            <h3>
+                <span class="step-number">2</span>
+                Văn bản sau làm sạch
+            </h3>
+
+            <div id="cleaned-text"
+                 class="preprocessing-text">
+            </div>
+
+        </div>
+
+        <div class="preprocessing-step">
+
+            <h3>
+                <span class="step-number">3</span>
+                Văn bản sau tách từ VnCoreNLP
+            </h3>
+
+            <div id="segmented-text"
+                 class="preprocessing-text segmented-text">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PHẠM VI MÔ HÌNH -->
+
+<section class="card mt-3">
+
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-info-circle"></i>
+            Lưu ý về kết quả phân loại
+        </h2>
+    </div>
+
+    <div class="card-body">
+
+        <p class="text-muted">
+            Hệ thống phân loại văn bản theo 10 nhóm chủ đề.
+            Các mô hình được huấn luyện và đánh giá trên
+            bộ dữ liệu VNTC.
+            Kết quả dự đoán trên bài đăng mạng xã hội
+            mang tính tham khảo và chưa được xác nhận
+            bằng bộ kiểm thử mạng xã hội độc lập.
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script src="{{ url_for('static', filename='js/predict.js') }}">
+</script>
+
+{% endblock %}

@@ -1,0 +1,4 @@
+﻿Dataset,Samples,Classes,Missing,Empty_Text,Duplicates,Invalid_Labels
+Train,26928,10,0,0,0,0
+Validation,6732,10,0,0,0,0
+Test,46788,10,0,0,0,0

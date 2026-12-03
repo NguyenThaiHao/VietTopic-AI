@@ -1,0 +1,356 @@
+﻿Model,True_Topic,Predicted_Topic,Count,True_Topic_Support,Confusion_Rate
+Linear SVM,Kinh doanh,Chính trị - Xã hội,252,4769,0.052841266512895786
+Linear SVM,Đời sống,Văn hóa,249,1876,0.13272921108742003
+Linear SVM,Pháp luật,Chính trị - Xã hội,162,3655,0.04432284541723666
+Linear SVM,Chính trị - Xã hội,Pháp luật,146,7236,0.020176893311221668
+Linear SVM,Đời sống,Chính trị - Xã hội,140,1876,0.07462686567164178
+Linear SVM,Kinh doanh,Vi tính,109,4769,0.022855944642482702
+Linear SVM,Chính trị - Xã hội,Sức khỏe,106,7236,0.014648977335544499
+Linear SVM,Văn hóa,Chính trị - Xã hội,105,5233,0.02006497229122874
+Linear SVM,Chính trị - Xã hội,Kinh doanh,94,7236,0.012990602542841349
+Linear SVM,Khoa học,Chính trị - Xã hội,73,1832,0.039847161572052404
+Linear SVM,Khoa học,Sức khỏe,73,1832,0.039847161572052404
+Linear SVM,Chính trị - Xã hội,Văn hóa,72,7236,0.009950248756218905
+Linear SVM,Thế giới,Chính trị - Xã hội,67,6581,0.01018082358304209
+Linear SVM,Đời sống,Sức khỏe,63,1876,0.033582089552238806
+Linear SVM,Đời sống,Thế giới,55,1876,0.02931769722814499
+Linear SVM,Đời sống,Khoa học,52,1876,0.02771855010660981
+Linear SVM,Chính trị - Xã hội,Đời sống,51,7236,0.007048092868988391
+Linear SVM,Thế giới,Kinh doanh,48,6581,0.007293724358000304
+Linear SVM,Khoa học,Đời sống,46,1832,0.025109170305676855
+Linear SVM,Thế giới,Văn hóa,46,6581,0.006989819176416958
+Linear SVM,Sức khỏe,Khoa học,44,5224,0.008422664624808576
+Linear SVM,Kinh doanh,Pháp luật,43,4769,0.009016565317676662
+Linear SVM,Kinh doanh,Thế giới,40,4769,0.00838750262109457
+Linear SVM,Thế giới,Sức khỏe,39,6581,0.005926151040875247
+Linear SVM,Vi tính,Chính trị - Xã hội,39,4321,0.009025688498032862
+Linear SVM,Chính trị - Xã hội,Thế giới,38,7236,0.005251520176893312
+Linear SVM,Chính trị - Xã hội,Vi tính,35,7236,0.004836926478717523
+Linear SVM,Khoa học,Thế giới,35,1832,0.01910480349344978
+Linear SVM,Khoa học,Vi tính,33,1832,0.018013100436681223
+Linear SVM,Sức khỏe,Chính trị - Xã hội,33,5224,0.006316998468606432
+Linear SVM,Chính trị - Xã hội,Khoa học,30,7236,0.0041459369817578775
+Linear SVM,Pháp luật,Kinh doanh,30,3655,0.008207934336525308
+Linear SVM,Văn hóa,Thế giới,30,5233,0.005732849226065355
+Linear SVM,Thế giới,Vi tính,29,6581,0.0044066251329585165
+Linear SVM,Sức khỏe,Đời sống,28,5224,0.005359877488514548
+Linear SVM,Thế giới,Khoa học,25,6581,0.003798814769791825
+Linear SVM,Đời sống,Vi tính,24,1876,0.01279317697228145
+Linear SVM,Thể thao,Văn hóa,24,6061,0.003959742616729912
+Linear SVM,Vi tính,Kinh doanh,23,4321,0.005322841934737329
+Linear SVM,Khoa học,Văn hóa,22,1832,0.012008733624454149
+Linear SVM,Đời sống,Pháp luật,21,1876,0.011194029850746268
+Linear SVM,Sức khỏe,Thế giới,21,5224,0.004019908116385911
+Linear SVM,Văn hóa,Đời sống,21,5233,0.004012994458245748
+Linear SVM,Thế giới,Pháp luật,20,6581,0.00303905181583346
+Linear SVM,Vi tính,Khoa học,19,4321,0.004397130293913446
+Linear SVM,Chính trị - Xã hội,Thể thao,18,7236,0.0024875621890547263
+Linear SVM,Đời sống,Thể thao,16,1876,0.008528784648187633
+Linear SVM,Khoa học,Kinh doanh,16,1832,0.008733624454148471
+Linear SVM,Vi tính,Thế giới,16,4321,0.0037028465632955336
+Linear SVM,Đời sống,Kinh doanh,15,1876,0.007995735607675906
+Linear SVM,Thế giới,Đời sống,15,6581,0.002279288861875095
+Linear SVM,Thế giới,Thể thao,15,6581,0.002279288861875095
+Linear SVM,Thể thao,Thế giới,14,6061,0.0023098498597591156
+Linear SVM,Văn hóa,Thể thao,14,5233,0.0026753296388304986
+Linear SVM,Kinh doanh,Đời sống,13,4769,0.002725938351855735
+Linear SVM,Thể thao,Chính trị - Xã hội,13,6061,0.002144860584062036
+Linear SVM,Vi tính,Văn hóa,13,4321,0.003008562832677621
+Linear SVM,Pháp luật,Sức khỏe,12,3655,0.003283173734610123
+Linear SVM,Sức khỏe,Kinh doanh,12,5224,0.002297090352220521
+Linear SVM,Kinh doanh,Sức khỏe,11,4769,0.0023065632208010066
+Linear SVM,Văn hóa,Khoa học,11,5233,0.0021020447162239633
+Linear SVM,Vi tính,Pháp luật,10,4321,0.0023142791020597086
+Linear SVM,Kinh doanh,Khoa học,9,4769,0.001887188089746278
+Linear SVM,Văn hóa,Pháp luật,9,5233,0.0017198547678196063
+Linear SVM,Văn hóa,Sức khỏe,9,5233,0.0017198547678196063
+Linear SVM,Pháp luật,Văn hóa,8,3655,0.002188782489740082
+Linear SVM,Sức khỏe,Pháp luật,8,5224,0.0015313935681470138
+Linear SVM,Sức khỏe,Vi tính,8,5224,0.0015313935681470138
+Linear SVM,Vi tính,Đời sống,8,4321,0.0018514232816477668
+Linear SVM,Thể thao,Pháp luật,7,6061,0.0011549249298795578
+Linear SVM,Thể thao,Khoa học,6,6061,0.000989935654182478
+Linear SVM,Thể thao,Sức khỏe,6,6061,0.000989935654182478
+Linear SVM,Văn hóa,Vi tính,6,5233,0.0011465698452130708
+Linear SVM,Khoa học,Thể thao,5,1832,0.0027292576419213972
+Linear SVM,Kinh doanh,Văn hóa,5,4769,0.0010484378276368212
+Linear SVM,Sức khỏe,Thể thao,5,5224,0.0009571209800918836
+Linear SVM,Pháp luật,Đời sống,4,3655,0.001094391244870041
+Linear SVM,Pháp luật,Vi tính,4,3655,0.001094391244870041
+Linear SVM,Sức khỏe,Văn hóa,4,5224,0.0007656967840735069
+Linear SVM,Văn hóa,Kinh doanh,4,5233,0.0007643798968087139
+Linear SVM,Vi tính,Thể thao,4,4321,0.0009257116408238834
+Linear SVM,Khoa học,Pháp luật,3,1832,0.0016375545851528383
+Linear SVM,Kinh doanh,Thể thao,3,4769,0.0006290626965820927
+Linear SVM,Vi tính,Sức khỏe,3,4321,0.0006942837306179125
+Linear SVM,Pháp luật,Thể thao,2,3655,0.0005471956224350205
+Linear SVM,Pháp luật,Khoa học,1,3655,0.00027359781121751026
+Linear SVM,Pháp luật,Thế giới,1,3655,0.00027359781121751026
+Linear SVM,Thể thao,Đời sống,1,6061,0.00016498927569707968
+Linear SVM,Thể thao,Kinh doanh,1,6061,0.00016498927569707968
+Linear SVM,Thể thao,Vi tính,1,6061,0.00016498927569707968
+Logistic Regression,Kinh doanh,Chính trị - Xã hội,272,4769,0.05703501782344307
+Logistic Regression,Đời sống,Văn hóa,246,1876,0.13113006396588486
+Logistic Regression,Pháp luật,Chính trị - Xã hội,177,3655,0.048426812585499315
+Logistic Regression,Chính trị - Xã hội,Pháp luật,136,7236,0.018794914317302378
+Logistic Regression,Đời sống,Chính trị - Xã hội,129,1876,0.06876332622601279
+Logistic Regression,Văn hóa,Chính trị - Xã hội,114,5233,0.021784827059048346
+Logistic Regression,Kinh doanh,Vi tính,89,4769,0.018662193331935417
+Logistic Regression,Chính trị - Xã hội,Kinh doanh,85,7236,0.011746821448313986
+Logistic Regression,Chính trị - Xã hội,Sức khỏe,83,7236,0.011470425649530127
+Logistic Regression,Thế giới,Chính trị - Xã hội,77,6581,0.011700349490958821
+Logistic Regression,Khoa học,Chính trị - Xã hội,72,1832,0.039301310043668124
+Logistic Regression,Khoa học,Sức khỏe,64,1832,0.034934497816593885
+Logistic Regression,Chính trị - Xã hội,Văn hóa,59,7236,0.008153676064123825
+Logistic Regression,Khoa học,Đời sống,57,1832,0.03111353711790393
+Logistic Regression,Kinh doanh,Thế giới,49,4769,0.010274690710840848
+Logistic Regression,Vi tính,Chính trị - Xã hội,49,4321,0.01133996760009257
+Logistic Regression,Sức khỏe,Khoa học,48,5224,0.009188361408882083
+Logistic Regression,Chính trị - Xã hội,Đời sống,47,7236,0.006495301271420674
+Logistic Regression,Đời sống,Sức khỏe,46,1876,0.024520255863539446
+Logistic Regression,Đời sống,Khoa học,43,1876,0.022921108742004266
+Logistic Regression,Kinh doanh,Pháp luật,43,4769,0.009016565317676662
+Logistic Regression,Vi tính,Kinh doanh,42,4321,0.009719972228650776
+Logistic Regression,Thế giới,Kinh doanh,40,6581,0.00607810363166692
+Logistic Regression,Thế giới,Văn hóa,40,6581,0.00607810363166692
+Logistic Regression,Đời sống,Thế giới,39,1876,0.020788912579957356
+Logistic Regression,Sức khỏe,Chính trị - Xã hội,39,5224,0.007465543644716692
+Logistic Regression,Sức khỏe,Đời sống,39,5224,0.007465543644716692
+Logistic Regression,Khoa học,Thế giới,37,1832,0.02019650655021834
+Logistic Regression,Chính trị - Xã hội,Thế giới,35,7236,0.004836926478717523
+Logistic Regression,Văn hóa,Thế giới,33,5233,0.00630613414867189
+Logistic Regression,Vi tính,Khoa học,32,4321,0.007405693126591067
+Logistic Regression,Chính trị - Xã hội,Vi tính,30,7236,0.0041459369817578775
+Logistic Regression,Pháp luật,Kinh doanh,30,3655,0.008207934336525308
+Logistic Regression,Thế giới,Sức khỏe,30,6581,0.00455857772375019
+Logistic Regression,Thể thao,Văn hóa,29,6061,0.004784688995215311
+Logistic Regression,Khoa học,Vi tính,25,1832,0.013646288209606987
+Logistic Regression,Khoa học,Văn hóa,24,1832,0.013100436681222707
+Logistic Regression,Thể thao,Chính trị - Xã hội,24,6061,0.003959742616729912
+Logistic Regression,Văn hóa,Đời sống,24,5233,0.004586279380852283
+Logistic Regression,Chính trị - Xã hội,Khoa học,23,7236,0.0031785516860143724
+Logistic Regression,Sức khỏe,Thế giới,22,5224,0.004211332312404288
+Logistic Regression,Thế giới,Đời sống,22,6581,0.003342956997416806
+Logistic Regression,Vi tính,Thế giới,22,4321,0.0050914140245313586
+Logistic Regression,Đời sống,Pháp luật,20,1876,0.010660980810234541
+Logistic Regression,Thế giới,Khoa học,20,6581,0.00303905181583346
+Logistic Regression,Đời sống,Vi tính,19,1876,0.010127931769722815
+Logistic Regression,Thế giới,Pháp luật,19,6581,0.002887099225041787
+Logistic Regression,Thế giới,Vi tính,19,6581,0.002887099225041787
+Logistic Regression,Thể thao,Thế giới,19,6061,0.003134796238244514
+Logistic Regression,Khoa học,Kinh doanh,17,1832,0.009279475982532752
+Logistic Regression,Kinh doanh,Đời sống,17,4769,0.003564688613965192
+Logistic Regression,Văn hóa,Pháp luật,16,5233,0.0030575195872348557
+Logistic Regression,Sức khỏe,Kinh doanh,15,5224,0.002871362940275651
+Logistic Regression,Đời sống,Kinh doanh,14,1876,0.007462686567164179
+Logistic Regression,Văn hóa,Khoa học,13,5233,0.0024842346646283204
+Logistic Regression,Vi tính,Đời sống,13,4321,0.003008562832677621
+Logistic Regression,Pháp luật,Sức khỏe,12,3655,0.003283173734610123
+Logistic Regression,Thế giới,Thể thao,12,6581,0.001823431089500076
+Logistic Regression,Văn hóa,Sức khỏe,12,5233,0.0022931396904261416
+Logistic Regression,Vi tính,Pháp luật,12,4321,0.00277713492247165
+Logistic Regression,Vi tính,Văn hóa,12,4321,0.00277713492247165
+Logistic Regression,Thể thao,Khoa học,11,6061,0.0018148820326678765
+Logistic Regression,Thể thao,Pháp luật,11,6061,0.0018148820326678765
+Logistic Regression,Chính trị - Xã hội,Thể thao,10,7236,0.0013819789939192924
+Logistic Regression,Đời sống,Thể thao,10,1876,0.005330490405117271
+Logistic Regression,Kinh doanh,Khoa học,10,4769,0.0020968756552736424
+Logistic Regression,Văn hóa,Thể thao,10,5233,0.0019109497420217848
+Logistic Regression,Pháp luật,Văn hóa,9,3655,0.0024623803009575923
+Logistic Regression,Sức khỏe,Pháp luật,8,5224,0.0015313935681470138
+Logistic Regression,Thể thao,Sức khỏe,7,6061,0.0011549249298795578
+Logistic Regression,Văn hóa,Vi tính,7,5233,0.0013376648194152493
+Logistic Regression,Kinh doanh,Sức khỏe,6,4769,0.0012581253931641854
+Logistic Regression,Pháp luật,Đời sống,6,3655,0.0016415868673050615
+Logistic Regression,Sức khỏe,Vi tính,6,5224,0.0011485451761102604
+Logistic Regression,Vi tính,Thể thao,6,4321,0.001388567461235825
+Logistic Regression,Sức khỏe,Thể thao,5,5224,0.0009571209800918836
+Logistic Regression,Văn hóa,Kinh doanh,5,5233,0.0009554748710108924
+Logistic Regression,Pháp luật,Vi tính,4,3655,0.001094391244870041
+Logistic Regression,Khoa học,Thể thao,3,1832,0.0016375545851528383
+Logistic Regression,Kinh doanh,Thể thao,3,4769,0.0006290626965820927
+Logistic Regression,Kinh doanh,Văn hóa,3,4769,0.0006290626965820927
+Logistic Regression,Thể thao,Kinh doanh,3,6061,0.000494967827091239
+Logistic Regression,Vi tính,Sức khỏe,3,4321,0.0006942837306179125
+Logistic Regression,Khoa học,Pháp luật,2,1832,0.001091703056768559
+Logistic Regression,Sức khỏe,Văn hóa,2,5224,0.00038284839203675346
+Logistic Regression,Thể thao,Đời sống,2,6061,0.00032997855139415937
+Logistic Regression,Thể thao,Vi tính,2,6061,0.00032997855139415937
+Logistic Regression,Pháp luật,Thể thao,1,3655,0.00027359781121751026
+Multinomial Naive Bayes,Kinh doanh,Chính trị - Xã hội,374,4769,0.07842314950723422
+Multinomial Naive Bayes,Đời sống,Văn hóa,306,1876,0.1631130063965885
+Multinomial Naive Bayes,Pháp luật,Chính trị - Xã hội,205,3655,0.0560875512995896
+Multinomial Naive Bayes,Chính trị - Xã hội,Kinh doanh,188,7236,0.025981205085682697
+Multinomial Naive Bayes,Chính trị - Xã hội,Pháp luật,187,7236,0.02584300718629077
+Multinomial Naive Bayes,Văn hóa,Chính trị - Xã hội,163,5233,0.031148480794955094
+Multinomial Naive Bayes,Sức khỏe,Chính trị - Xã hội,158,5224,0.03024502297090352
+Multinomial Naive Bayes,Chính trị - Xã hội,Đời sống,151,7236,0.020867882808181314
+Multinomial Naive Bayes,Vi tính,Chính trị - Xã hội,137,4321,0.031705623698218006
+Multinomial Naive Bayes,Kinh doanh,Vi tính,111,4769,0.023275319773537428
+Multinomial Naive Bayes,Vi tính,Kinh doanh,111,4321,0.02568849803286276
+Multinomial Naive Bayes,Thế giới,Văn hóa,109,6581,0.016562832396292356
+Multinomial Naive Bayes,Khoa học,Chính trị - Xã hội,108,1832,0.05895196506550218
+Multinomial Naive Bayes,Chính trị - Xã hội,Văn hóa,103,7236,0.014234383637368711
+Multinomial Naive Bayes,Khoa học,Đời sống,103,1832,0.056222707423580785
+Multinomial Naive Bayes,Thế giới,Chính trị - Xã hội,100,6581,0.0151952590791673
+Multinomial Naive Bayes,Thể thao,Văn hóa,80,6061,0.013199142055766375
+Multinomial Naive Bayes,Thế giới,Kinh doanh,79,6581,0.012004254672542167
+Multinomial Naive Bayes,Chính trị - Xã hội,Thế giới,76,7236,0.010503040353786623
+Multinomial Naive Bayes,Thể thao,Chính trị - Xã hội,75,6061,0.012374195677280977
+Multinomial Naive Bayes,Khoa học,Sức khỏe,74,1832,0.04039301310043668
+Multinomial Naive Bayes,Đời sống,Chính trị - Xã hội,72,1876,0.03837953091684435
+Multinomial Naive Bayes,Sức khỏe,Khoa học,68,5224,0.013016845329249618
+Multinomial Naive Bayes,Văn hóa,Thế giới,68,5233,0.012994458245748138
+Multinomial Naive Bayes,Đời sống,Khoa học,66,1876,0.035181236673773986
+Multinomial Naive Bayes,Kinh doanh,Thế giới,66,4769,0.013839379324806039
+Multinomial Naive Bayes,Đời sống,Sức khỏe,60,1876,0.031982942430703626
+Multinomial Naive Bayes,Chính trị - Xã hội,Sức khỏe,59,7236,0.008153676064123825
+Multinomial Naive Bayes,Sức khỏe,Đời sống,59,5224,0.011294027565084226
+Multinomial Naive Bayes,Thể thao,Pháp luật,56,6061,0.009239399439036462
+Multinomial Naive Bayes,Vi tính,Thế giới,50,4321,0.011571395510298541
+Multinomial Naive Bayes,Thế giới,Khoa học,49,6581,0.007445676948791977
+Multinomial Naive Bayes,Chính trị - Xã hội,Khoa học,48,7236,0.006633499170812604
+Multinomial Naive Bayes,Sức khỏe,Thế giới,47,5224,0.008996937212863706
+Multinomial Naive Bayes,Vi tính,Khoa học,43,4321,0.009951400138856746
+Multinomial Naive Bayes,Văn hóa,Đời sống,42,5233,0.008025988916491497
+Multinomial Naive Bayes,Thế giới,Đời sống,39,6581,0.005926151040875247
+Multinomial Naive Bayes,Kinh doanh,Pháp luật,38,4769,0.00796812749003984
+Multinomial Naive Bayes,Sức khỏe,Kinh doanh,37,5224,0.007082695252679939
+Multinomial Naive Bayes,Vi tính,Đời sống,37,4321,0.00856283267762092
+Multinomial Naive Bayes,Thế giới,Sức khỏe,36,6581,0.005470293268500228
+Multinomial Naive Bayes,Thể thao,Thế giới,35,6061,0.005774624649397789
+Multinomial Naive Bayes,Văn hóa,Khoa học,35,5233,0.006688324097076247
+Multinomial Naive Bayes,Khoa học,Thế giới,32,1832,0.017467248908296942
+Multinomial Naive Bayes,Pháp luật,Kinh doanh,31,3655,0.008481532147742818
+Multinomial Naive Bayes,Vi tính,Văn hóa,30,4321,0.006942837306179125
+Multinomial Naive Bayes,Khoa học,Vi tính,28,1832,0.015283842794759825
+Multinomial Naive Bayes,Chính trị - Xã hội,Vi tính,27,7236,0.0037313432835820895
+Multinomial Naive Bayes,Thế giới,Pháp luật,27,6581,0.004102719951375171
+Multinomial Naive Bayes,Khoa học,Kinh doanh,25,1832,0.013646288209606987
+Multinomial Naive Bayes,Pháp luật,Đời sống,24,3655,0.006566347469220246
+Multinomial Naive Bayes,Đời sống,Vi tính,22,1876,0.011727078891257996
+Multinomial Naive Bayes,Thế giới,Vi tính,19,6581,0.002887099225041787
+Multinomial Naive Bayes,Khoa học,Văn hóa,18,1832,0.009825327510917031
+Multinomial Naive Bayes,Đời sống,Pháp luật,17,1876,0.00906183368869936
+Multinomial Naive Bayes,Kinh doanh,Văn hóa,16,4769,0.003355001048437828
+Multinomial Naive Bayes,Đời sống,Thế giới,15,1876,0.007995735607675906
+Multinomial Naive Bayes,Văn hóa,Vi tính,14,5233,0.0026753296388304986
+Multinomial Naive Bayes,Thể thao,Khoa học,13,6061,0.002144860584062036
+Multinomial Naive Bayes,Kinh doanh,Đời sống,12,4769,0.0025162507863283707
+Multinomial Naive Bayes,Thể thao,Đời sống,12,6061,0.001979871308364956
+Multinomial Naive Bayes,Văn hóa,Pháp luật,12,5233,0.0022931396904261416
+Multinomial Naive Bayes,Kinh doanh,Khoa học,11,4769,0.0023065632208010066
+Multinomial Naive Bayes,Vi tính,Pháp luật,11,4321,0.0025457070122656793
+Multinomial Naive Bayes,Pháp luật,Văn hóa,10,3655,0.0027359781121751026
+Multinomial Naive Bayes,Pháp luật,Sức khỏe,9,3655,0.0024623803009575923
+Multinomial Naive Bayes,Sức khỏe,Pháp luật,9,5224,0.0017228177641653904
+Multinomial Naive Bayes,Thể thao,Sức khỏe,9,6061,0.0014849034812737172
+Multinomial Naive Bayes,Đời sống,Kinh doanh,8,1876,0.0042643923240938165
+Multinomial Naive Bayes,Văn hóa,Kinh doanh,8,5233,0.0015287597936174278
+Multinomial Naive Bayes,Thể thao,Kinh doanh,7,6061,0.0011549249298795578
+Multinomial Naive Bayes,Thể thao,Vi tính,7,6061,0.0011549249298795578
+Multinomial Naive Bayes,Thế giới,Thể thao,6,6581,0.000911715544750038
+Multinomial Naive Bayes,Văn hóa,Sức khỏe,6,5233,0.0011465698452130708
+Multinomial Naive Bayes,Sức khỏe,Văn hóa,5,5224,0.0009571209800918836
+Multinomial Naive Bayes,Văn hóa,Thể thao,5,5233,0.0009554748710108924
+Multinomial Naive Bayes,Vi tính,Thể thao,5,4321,0.0011571395510298543
+Multinomial Naive Bayes,Kinh doanh,Sức khỏe,4,4769,0.000838750262109457
+Multinomial Naive Bayes,Kinh doanh,Thể thao,4,4769,0.000838750262109457
+Multinomial Naive Bayes,Pháp luật,Vi tính,4,3655,0.001094391244870041
+Multinomial Naive Bayes,Sức khỏe,Vi tính,4,5224,0.0007656967840735069
+Multinomial Naive Bayes,Vi tính,Sức khỏe,4,4321,0.0009257116408238834
+Multinomial Naive Bayes,Pháp luật,Thế giới,3,3655,0.0008207934336525308
+Multinomial Naive Bayes,Sức khỏe,Thể thao,3,5224,0.0005742725880551302
+Multinomial Naive Bayes,Chính trị - Xã hội,Thể thao,2,7236,0.0002763957987838585
+Multinomial Naive Bayes,Khoa học,Thể thao,2,1832,0.001091703056768559
+Multinomial Naive Bayes,Đời sống,Thể thao,1,1876,0.0005330490405117271
+Multinomial Naive Bayes,Khoa học,Pháp luật,1,1832,0.0005458515283842794
+Multinomial Naive Bayes,Pháp luật,Thể thao,1,3655,0.00027359781121751026
+PhoBERT,Đời sống,Chính trị - Xã hội,362,1876,0.1929637526652452
+PhoBERT,Đời sống,Văn hóa,322,1876,0.17164179104477612
+PhoBERT,Kinh doanh,Chính trị - Xã hội,239,4769,0.05011532816104005
+PhoBERT,Chính trị - Xã hội,Pháp luật,187,7236,0.02584300718629077
+PhoBERT,Chính trị - Xã hội,Kinh doanh,171,7236,0.0236318407960199
+PhoBERT,Pháp luật,Chính trị - Xã hội,171,3655,0.046785225718194254
+PhoBERT,Kinh doanh,Vi tính,145,4769,0.030404697001467813
+PhoBERT,Đời sống,Sức khỏe,121,1876,0.06449893390191898
+PhoBERT,Chính trị - Xã hội,Sức khỏe,120,7236,0.01658374792703151
+PhoBERT,Đời sống,Khoa học,120,1876,0.06396588486140725
+PhoBERT,Khoa học,Sức khỏe,110,1832,0.060043668122270744
+PhoBERT,Văn hóa,Chính trị - Xã hội,98,5233,0.01872730747181349
+PhoBERT,Đời sống,Thế giới,95,1876,0.05063965884861407
+PhoBERT,Chính trị - Xã hội,Văn hóa,76,7236,0.010503040353786623
+PhoBERT,Thế giới,Kinh doanh,74,6581,0.011244491718583802
+PhoBERT,Sức khỏe,Khoa học,67,5224,0.01282542113323124
+PhoBERT,Thế giới,Văn hóa,59,6581,0.008965202856708708
+PhoBERT,Chính trị - Xã hội,Vi tính,58,7236,0.008015478164731896
+PhoBERT,Khoa học,Chính trị - Xã hội,58,1832,0.03165938864628821
+PhoBERT,Thế giới,Khoa học,54,6581,0.008205439902750342
+PhoBERT,Chính trị - Xã hội,Thế giới,52,7236,0.007186290768380321
+PhoBERT,Vi tính,Khoa học,50,4321,0.011571395510298541
+PhoBERT,Thế giới,Chính trị - Xã hội,48,6581,0.007293724358000304
+PhoBERT,Thế giới,Sức khỏe,48,6581,0.007293724358000304
+PhoBERT,Chính trị - Xã hội,Khoa học,46,7236,0.006357103372028745
+PhoBERT,Chính trị - Xã hội,Đời sống,45,7236,0.006218905472636816
+PhoBERT,Sức khỏe,Chính trị - Xã hội,43,5224,0.008231240428790199
+PhoBERT,Khoa học,Thế giới,40,1832,0.021834061135371178
+PhoBERT,Kinh doanh,Pháp luật,40,4769,0.00838750262109457
+PhoBERT,Văn hóa,Thế giới,39,5233,0.007452703993884961
+PhoBERT,Pháp luật,Kinh doanh,36,3655,0.00984952120383037
+PhoBERT,Thế giới,Vi tính,36,6581,0.005470293268500228
+PhoBERT,Đời sống,Kinh doanh,35,1876,0.018656716417910446
+PhoBERT,Văn hóa,Đời sống,35,5233,0.006688324097076247
+PhoBERT,Thế giới,Thể thao,33,6581,0.005014435496125209
+PhoBERT,Khoa học,Vi tính,32,1832,0.017467248908296942
+PhoBERT,Kinh doanh,Khoa học,31,4769,0.006500314531348291
+PhoBERT,Kinh doanh,Thế giới,31,4769,0.006500314531348291
+PhoBERT,Đời sống,Vi tính,30,1876,0.015991471215351813
+PhoBERT,Sức khỏe,Đời sống,30,5224,0.005742725880551302
+PhoBERT,Vi tính,Chính trị - Xã hội,30,4321,0.006942837306179125
+PhoBERT,Đời sống,Pháp luật,29,1876,0.015458422174840085
+PhoBERT,Khoa học,Đời sống,28,1832,0.015283842794759825
+PhoBERT,Khoa học,Văn hóa,25,1832,0.013646288209606987
+PhoBERT,Vi tính,Kinh doanh,24,4321,0.0055542698449433
+PhoBERT,Đời sống,Thể thao,22,1876,0.011727078891257996
+PhoBERT,Thể thao,Văn hóa,17,6061,0.0028048176868503546
+PhoBERT,Thể thao,Chính trị - Xã hội,16,6061,0.002639828411153275
+PhoBERT,Chính trị - Xã hội,Thể thao,15,7236,0.0020729684908789387
+PhoBERT,Kinh doanh,Sức khỏe,14,4769,0.002935625917383099
+PhoBERT,Văn hóa,Khoa học,14,5233,0.0026753296388304986
+PhoBERT,Sức khỏe,Thế giới,12,5224,0.002297090352220521
+PhoBERT,Văn hóa,Thể thao,12,5233,0.0022931396904261416
+PhoBERT,Vi tính,Thế giới,12,4321,0.00277713492247165
+PhoBERT,Vi tính,Văn hóa,12,4321,0.00277713492247165
+PhoBERT,Khoa học,Kinh doanh,11,1832,0.006004366812227074
+PhoBERT,Kinh doanh,Đời sống,11,4769,0.0023065632208010066
+PhoBERT,Pháp luật,Đời sống,11,3655,0.003009575923392613
+PhoBERT,Thế giới,Đời sống,11,6581,0.001671478498708403
+PhoBERT,Sức khỏe,Pháp luật,9,5224,0.0017228177641653904
+PhoBERT,Pháp luật,Văn hóa,8,3655,0.002188782489740082
+PhoBERT,Thế giới,Pháp luật,8,6581,0.001215620726333384
+PhoBERT,Văn hóa,Pháp luật,8,5233,0.0015287597936174278
+PhoBERT,Kinh doanh,Văn hóa,7,4769,0.0014678129586915495
+PhoBERT,Sức khỏe,Kinh doanh,7,5224,0.001339969372128637
+PhoBERT,Thể thao,Đời sống,7,6061,0.0011549249298795578
+PhoBERT,Văn hóa,Vi tính,7,5233,0.0013376648194152493
+PhoBERT,Khoa học,Thể thao,6,1832,0.0032751091703056767
+PhoBERT,Sức khỏe,Thể thao,6,5224,0.0011485451761102604
+PhoBERT,Sức khỏe,Vi tính,6,5224,0.0011485451761102604
+PhoBERT,Văn hóa,Kinh doanh,6,5233,0.0011465698452130708
+PhoBERT,Vi tính,Sức khỏe,6,4321,0.001388567461235825
+PhoBERT,Pháp luật,Sức khỏe,5,3655,0.0013679890560875513
+PhoBERT,Pháp luật,Vi tính,5,3655,0.0013679890560875513
+PhoBERT,Thể thao,Pháp luật,5,6061,0.0008249463784853984
+PhoBERT,Vi tính,Đời sống,5,4321,0.0011571395510298543
+PhoBERT,Kinh doanh,Thể thao,4,4769,0.000838750262109457
+PhoBERT,Pháp luật,Thể thao,4,3655,0.001094391244870041
+PhoBERT,Sức khỏe,Văn hóa,4,5224,0.0007656967840735069
+PhoBERT,Thể thao,Khoa học,4,6061,0.0006599571027883187
+PhoBERT,Vi tính,Pháp luật,4,4321,0.0009257116408238834
+PhoBERT,Thể thao,Sức khỏe,3,6061,0.000494967827091239
+PhoBERT,Khoa học,Pháp luật,2,1832,0.001091703056768559
+PhoBERT,Thể thao,Thế giới,2,6061,0.00032997855139415937
+PhoBERT,Vi tính,Thể thao,2,4321,0.0004628558204119417
+PhoBERT,Pháp luật,Thế giới,1,3655,0.00027359781121751026
+PhoBERT,Thể thao,Kinh doanh,1,6061,0.00016498927569707968
+PhoBERT,Văn hóa,Sức khỏe,1,5233,0.00019109497420217848

@@ -1,0 +1,112 @@
+
+# ==========================================
+# VIETTOPIC AI - GITIGNORE
+# ==========================================
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Dataset
+data/
+*.parquet
+*.npz
+*.npy
+
+# Trained AI models
+*.joblib
+*.pkl
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+
+# Training checkpoints
+checkpoint-*/
+checkpoints/
+wandb/
+runs/
+
+# SQLite database
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Uploaded files
+uploads/
+app/uploads/
+
+# Detailed prediction results
+results/metrics/*predictions.csv
+results/metrics/*probabilities.csv
+results/metrics/*logits.csv
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# END GITIGNORE
+# PhoBERT export folders
+/PHOBERT_FINAL_EXPORT/
+/PHOBERT_FINAL_EXPORT - Copy/
+
+# Additional SQLite temporary files
+*.db-journal
+*.sqlite-journal
+*.sqlite3-journal
+# Backup files
+*.bak
+*.backup
+*.old
+# Allow trained models through Git LFS
+!/models/machine_learning/*.joblib
+!/models/phobert/model.safetensors

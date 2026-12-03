@@ -1,0 +1,14 @@
+{
+    "model_name": "vinai/phobert-base",
+    "max_length": 256,
+    "truncation": true,
+    "truncation_side": "right",
+    "padding": "dynamic",
+    "padding_side": "right",
+    "pad_to_multiple_of": 8,
+    "num_classes": 10,
+    "train_samples": 26928,
+    "validation_samples": 6732,
+    "random_state": 42,
+    "test_used": false
+}

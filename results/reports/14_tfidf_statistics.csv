@@ -1,0 +1,4 @@
+﻿Dataset,Documents,Features,Nonzero_Values,Density_Percent,Memory_MB,Zero_Vectors
+Train,26928,50000,8725288,0.648,66.67,0
+Validation,6732,50000,2164562,0.6431,16.54,0
+Test,46788,50000,15752522,0.6734,120.36,0

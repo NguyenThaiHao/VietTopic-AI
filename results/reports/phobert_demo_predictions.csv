@@ -1,0 +1,11 @@
+﻿Sample_ID,Text,Expected_Topic,Predicted_Topic,Confidence,Correct
+1,Đội_tuyển Việt_Nam giành chiến_thắng trong trận chung_kết bóng_đá Đông_Nam_Á .,Thể thao,Thể thao,0.9965382814407349,True
+2,Công_nghệ trí_tuệ nhân_tạo đang được ứng_dụng trong phát_triển phần_mềm và hệ_thống máy_tính .,Vi tính,Vi tính,0.9641752243041992,True
+3,Bác_sĩ khuyến_cáo người_dân nên tập_thể_dục thường_xuyên và duy_trì chế_độ dinh_dưỡng hợp_lý để bảo_vệ sức_khỏe .,Sức khỏe,Sức khỏe,0.9933475852012634,True
+4,Doanh_nghiệp công_bố doanh_thu và lợi_nhuận tăng_mạnh trong quý này nhờ mở_rộng thị_trường .,Kinh doanh,Kinh doanh,0.9911550283432007,True
+5,Cơ_quan công_an đang điều_tra vụ_án lừa_đảo chiếm_đoạt tài_sản theo quy_định của pháp_luật .,Pháp luật,Pháp luật,0.9937817454338074,True
+6,Lễ_hội văn_hóa truyền_thống thu_hút đông_đảo du_khách đến tham_quan và trải_nghiệm .,Văn hóa,Chính trị - Xã hội,0.9842958450317383,False
+7,Các nhà_khoa_học phát_hiện một loài sinh_vật mới trong quá_trình nghiên_cứu hệ_sinh_thái .,Khoa học,Khoa học,0.9875175356864929,True
+8,Các quốc_gia tổ_chức hội_nghị quốc_tế nhằm thảo_luận về quan_hệ ngoại_giao và hợp_tác toàn_cầu .,Thế giới,Chính trị - Xã hội,0.9488995671272278,False
+9,"Cuối_tuần cả gia_đình cùng nấu_ăn , dọn_dẹp nhà_cửa và chia_sẻ những câu_chuyện trong cuộc_sống hằng_ngày .",Đời sống,Đời sống,0.9923284649848938,True
+10,Chính_phủ triển_khai chính_sách an_sinh xã_hội nhằm hỗ_trợ người_dân có hoàn_cảnh khó_khăn .,Chính trị - Xã hội,Chính trị - Xã hội,0.9930068254470825,True

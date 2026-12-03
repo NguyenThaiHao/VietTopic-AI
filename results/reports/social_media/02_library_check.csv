@@ -1,0 +1,12 @@
+﻿Library,Installed,Status
+numpy,True,OK
+pandas,True,OK
+scikit-learn,True,OK
+joblib,True,OK
+matplotlib,True,OK
+seaborn,True,OK
+PyTorch,True,OK
+Transformers,True,OK
+Safetensors,True,OK
+SentencePiece,True,OK
+VnCoreNLP,True,OK

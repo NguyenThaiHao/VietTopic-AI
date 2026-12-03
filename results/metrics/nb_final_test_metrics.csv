@@ -1,0 +1,2 @@
+﻿Model,Dataset,Samples,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Prediction_Time_Seconds,Correct_Predictions,Incorrect_Predictions
+Multinomial Naive Bayes,Test,46788,0.9005941694451569,0.8867346350042815,0.8796048992457187,0.8827693067604099,0.900915142270096,1.6392112999456003,42137,4651

@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        {% block title %}Tổng quan{% endblock %} | VietTopic AI
+    </title>
+
+    <!-- Font chữ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS chính -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+    {% block extra_css %}{% endblock %}
+
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <a class="brand" href="/">
+
+                <div class="brand-icon">
+                    <i class="bi bi-cpu-fill"></i>
+                </div>
+
+                <div class="brand-text">
+                    <h2>VietTopic AI</h2>
+                    <span>Vietnamese Topic Classification</span>
+                </div>
+
+            </a>
+
+            <div class="sidebar-label">
+                TỔNG QUAN
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="/"
+                   class="nav-link {{ 'active' if request.path == '/' else '' }}">
+                    <i class="bi bi-grid-1x2-fill"></i>
+                    <span>Tổng quan</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-label">
+                PHÂN LOẠI CHỦ ĐỀ
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="/predict"
+                   class="nav-link {{ 'active' if request.path == '/predict' else '' }}">
+                    <i class="bi bi-file-earmark-text"></i>
+                    <span>Phân loại văn bản</span>
+                </a>
+
+                <a href="/compare"
+                   class="nav-link {{ 'active' if request.path == '/compare' else '' }}">
+                    <i class="bi bi-diagram-3"></i>
+                    <span>So sánh mô hình</span>
+                </a>
+
+                <a href="/batch"
+                   class="nav-link {{ 'active' if request.path == '/batch' else '' }}">
+                    <i class="bi bi-files"></i>
+                    <span>Phân loại hàng loạt</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-label">
+                QUẢN LÝ DỮ LIỆU
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="/history"
+                   class="nav-link {{ 'active' if request.path == '/history' else '' }}">
+                    <i class="bi bi-clock-history"></i>
+                    <span>Lịch sử phân loại</span>
+                </a>
+
+                <a href="/statistics"
+                   class="nav-link {{ 'active' if request.path == '/statistics' else '' }}">
+                    <i class="bi bi-bar-chart-line"></i>
+                    <span>Thống kê</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-label">
+                NGHIÊN CỨU
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="/metrics"
+                   class="nav-link {{ 'active' if request.path == '/metrics' else '' }}">
+                    <i class="bi bi-graph-up-arrow"></i>
+                    <span>Kết quả thực nghiệm</span>
+                </a>
+
+                <a href="/about"
+                   class="nav-link {{ 'active' if request.path == '/about' else '' }}">
+                    <i class="bi bi-info-circle"></i>
+                    <span>Giới thiệu đề tài</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+
+                <div class="system-indicator">
+
+                    <span class="status-dot"
+                          id="sidebar-status-dot"></span>
+
+                    <div>
+                        <strong>Trạng thái hệ thống</strong>
+                        <p id="sidebar-status">
+                            Đang kiểm tra...
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="sidebar-version">
+                    VietTopic AI · Phiên bản 1.0
+                </div>
+
+            </div>
+
+        </aside>
+
+        <div class="sidebar-overlay"
+             id="sidebar-overlay"></div>
+
+        <!-- NỘI DUNG CHÍNH -->
+
+        <div class="main-wrapper">
+
+            <!-- HEADER -->
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button class="menu-toggle"
+                            id="menu-toggle"
+                            aria-label="Mở menu">
+                        <i class="bi bi-list"></i>
+                    </button>
+
+                    <div class="breadcrumb">
+                        <i class="bi bi-house-door"></i>
+                        <span>/</span>
+
+                        <span>
+                            {% block breadcrumb %}
+                                Tổng quan
+                            {% endblock %}
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="topbar-right">
+
+                    <div class="header-status">
+
+                        <span class="status-dot"
+                              id="header-status-dot"></span>
+
+                        <span id="header-status">
+                            Đang kiểm tra
+                        </span>
+
+                    </div>
+
+                    <div class="header-divider"></div>
+
+                    <div class="technology-label">
+
+                        <i class="bi bi-cpu"></i>
+                        <span>PhoBERT & ML</span>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- PAGE CONTENT -->
+
+            <main class="main-content">
+
+                {% block content %}{% endblock %}
+
+            </main>
+
+            <!-- FOOTER -->
+
+            <footer class="main-footer">
+
+                <div>
+                    <strong>VietTopic AI</strong>
+                    — Hệ thống phân loại chủ đề tiếng Việt
+                </div>
+
+                <div>
+                    Ứng dụng PhoBERT và học máy
+                </div>
+
+            </footer>
+
+        </div>
+
+    </div>
+
+    <!-- THÔNG BÁO -->
+
+    <div id="toast-container"
+         class="toast-container"
+         aria-live="polite"></div>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+    {% block scripts %}{% endblock %}
+
+</body>
+
+</html>

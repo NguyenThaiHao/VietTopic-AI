@@ -1,0 +1,7 @@
+﻿File,Rows,Columns,Column_Names
+1.5flash_content_classified.csv,2796,4,"post_id, content, comment_ids, label_from_content"
+2.0flash_content_classified.csv,2796,4,"post_id, content, comment_ids, label_from_content"
+content_posts.csv,1006,2,"post_id, content"
+posts_new.csv,1006,3,"post_id, content, comment_ids"
+posts_new_content_classified.csv,1505,4,"post_id, content, comment_ids, label_from_content"
+posts_new_with_keywords_classified.csv,1006,5,"post_id, content, comment_ids, label, keywords"

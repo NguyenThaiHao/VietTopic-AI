@@ -1,0 +1,2 @@
+﻿Model,Dataset,Samples,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Prediction_Time_Seconds,Correct_Predictions,Incorrect_Predictions
+Linear SVM,Test,46788,0.9332307429255364,0.9262630563614304,0.9089340585791119,0.9159250965832904,0.9322769598780494,0.5302238999865949,43664,3124

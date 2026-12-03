@@ -1,0 +1,285 @@
+
+{% extends "base.html" %}
+
+{% block title %}Lịch sử phân loại{% endblock %}
+{% block breadcrumb %}Lịch sử phân loại{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1>Lịch sử phân loại</h1>
+    <p>
+        Tra cứu và quản lý các kết quả phân loại
+        đã được lưu trong hệ thống.
+    </p>
+</section>
+
+<!-- TÌM KIẾM VÀ BỘ LỌC -->
+
+<section class="card mb-3">
+
+    <div class="card-header">
+        <div>
+            <h2>
+                <i class="bi bi-funnel"></i>
+                Tìm kiếm và bộ lọc
+            </h2>
+            <p>Tìm kiếm kết quả theo nội dung, mô hình và chủ đề.</p>
+        </div>
+    </div>
+
+    <div class="card-body">
+
+        <form id="history-filter-form">
+
+            <div class="form-group">
+
+                <label class="form-label" for="history-keyword">
+                    Tìm kiếm nội dung
+                </label>
+
+                <input type="text"
+                       id="history-keyword"
+                       class="form-control"
+                       placeholder="Nhập từ khóa cần tìm kiếm...">
+
+            </div>
+
+            <div class="history-filter-grid">
+
+                <div class="form-group">
+
+                    <label class="form-label" for="history-model">
+                        Mô hình AI
+                    </label>
+
+                    <select id="history-model" class="form-control">
+
+                        <option value="">Tất cả mô hình</option>
+
+                        <option value="linear_svm">
+                            Linear SVM
+                        </option>
+
+                        <option value="logistic_regression">
+                            Logistic Regression
+                        </option>
+
+                        <option value="naive_bayes">
+                            Multinomial Naive Bayes
+                        </option>
+
+                        <option value="phobert">
+                            PhoBERT
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label class="form-label" for="history-topic">
+                        Chủ đề
+                    </label>
+
+                    <select id="history-topic" class="form-control">
+
+                        <option value="">Tất cả chủ đề</option>
+                        <option>Chính trị - Xã hội</option>
+                        <option>Đời sống</option>
+                        <option>Khoa học</option>
+                        <option>Kinh doanh</option>
+                        <option>Pháp luật</option>
+                        <option>Sức khỏe</option>
+                        <option>Thế giới</option>
+                        <option>Thể thao</option>
+                        <option>Văn hóa</option>
+                        <option>Vi tính</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label class="form-label" for="history-page-size">
+                        Số kết quả mỗi trang
+                    </label>
+
+                    <select id="history-page-size" class="form-control">
+
+                        <option value="10">10 kết quả</option>
+                        <option value="20" selected>20 kết quả</option>
+                        <option value="50">50 kết quả</option>
+                        <option value="100">100 kết quả</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="button-group">
+
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-search"></i>
+                    Tìm kiếm
+                </button>
+
+                <button type="button"
+                        id="history-reset"
+                        class="btn btn-outline">
+                    <i class="bi bi-arrow-counterclockwise"></i>
+                    Đặt lại bộ lọc
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- DANH SÁCH LỊCH SỬ -->
+
+<section class="card">
+
+    <div class="card-header">
+
+        <div>
+            <h2>
+                <i class="bi bi-clock-history"></i>
+                Danh sách lịch sử
+            </h2>
+
+            <p id="history-summary">Đang tải dữ liệu...</p>
+        </div>
+
+        <div class="button-group">
+
+            <button type="button"
+                    id="history-refresh"
+                    class="btn btn-outline">
+                <i class="bi bi-arrow-clockwise"></i>
+                Làm mới
+            </button>
+
+            <button type="button"
+                    id="history-delete-all"
+                    class="btn history-danger">
+                <i class="bi bi-trash"></i>
+                Xóa toàn bộ
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="table-wrapper history-table-wrapper">
+
+        <table class="data-table">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nội dung bài đăng</th>
+                    <th>Mô hình</th>
+                    <th>Chủ đề</th>
+                    <th>Điểm dự đoán</th>
+                    <th>Hình thức</th>
+                    <th>Thời gian tạo</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+
+            <tbody id="history-table-body"></tbody>
+
+        </table>
+
+    </div>
+
+    <div id="history-empty" class="empty-state hidden">
+
+        <i class="bi bi-clock-history"></i>
+
+        <h3>Không tìm thấy kết quả</h3>
+
+        <p>
+            Chưa có dữ liệu lịch sử hoặc không có
+            kết quả phù hợp với bộ lọc.
+        </p>
+
+    </div>
+
+    <div class="history-pagination">
+
+        <span id="history-page-info">Trang 1</span>
+
+        <div class="history-pagination-buttons">
+
+            <button type="button"
+                    id="history-prev"
+                    class="btn btn-outline">
+
+                <i class="bi bi-chevron-left"></i>
+                Trước
+
+            </button>
+
+            <span id="history-current-page">1</span>
+
+            <button type="button"
+                    id="history-next"
+                    class="btn btn-outline">
+
+                Sau
+                <i class="bi bi-chevron-right"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- HỘP THOẠI XEM CHI TIẾT -->
+
+<dialog id="history-detail-modal" class="history-modal">
+
+    <div class="history-modal-header">
+
+        <div>
+            <h2>Chi tiết kết quả phân loại</h2>
+            <p id="history-detail-id"></p>
+        </div>
+
+        <button type="button"
+                id="history-close-modal"
+                class="btn btn-outline"
+                aria-label="Đóng">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+    </div>
+
+    <div class="history-modal-body"
+         id="history-detail-content">
+    </div>
+
+        <div class="history-modal-footer">
+        <button type="button"
+                id="history-close-footer"
+                class="btn btn-outline">
+            Đóng
+        </button>
+    </div>
+</dialog>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/history.js') }}"></script>
+{% endblock %}

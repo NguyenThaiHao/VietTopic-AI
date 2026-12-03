@@ -1,0 +1,37 @@
+﻿Model,True_Topic,Predicted_Topic,Count,True_Topic_Support,Confusion_Rate
+Linear SVM,Đời sống,Văn hóa,249,1876,0.13272921108742003
+Linear SVM,Đời sống,Chính trị - Xã hội,140,1876,0.07462686567164178
+Linear SVM,Đời sống,Sức khỏe,63,1876,0.033582089552238806
+Linear SVM,Đời sống,Thế giới,55,1876,0.02931769722814499
+Linear SVM,Đời sống,Khoa học,52,1876,0.02771855010660981
+Linear SVM,Đời sống,Vi tính,24,1876,0.01279317697228145
+Linear SVM,Đời sống,Pháp luật,21,1876,0.011194029850746268
+Linear SVM,Đời sống,Thể thao,16,1876,0.008528784648187633
+Linear SVM,Đời sống,Kinh doanh,15,1876,0.007995735607675906
+Logistic Regression,Đời sống,Văn hóa,246,1876,0.13113006396588486
+Logistic Regression,Đời sống,Chính trị - Xã hội,129,1876,0.06876332622601279
+Logistic Regression,Đời sống,Sức khỏe,46,1876,0.024520255863539446
+Logistic Regression,Đời sống,Khoa học,43,1876,0.022921108742004266
+Logistic Regression,Đời sống,Thế giới,39,1876,0.020788912579957356
+Logistic Regression,Đời sống,Pháp luật,20,1876,0.010660980810234541
+Logistic Regression,Đời sống,Vi tính,19,1876,0.010127931769722815
+Logistic Regression,Đời sống,Kinh doanh,14,1876,0.007462686567164179
+Logistic Regression,Đời sống,Thể thao,10,1876,0.005330490405117271
+Multinomial Naive Bayes,Đời sống,Văn hóa,306,1876,0.1631130063965885
+Multinomial Naive Bayes,Đời sống,Chính trị - Xã hội,72,1876,0.03837953091684435
+Multinomial Naive Bayes,Đời sống,Khoa học,66,1876,0.035181236673773986
+Multinomial Naive Bayes,Đời sống,Sức khỏe,60,1876,0.031982942430703626
+Multinomial Naive Bayes,Đời sống,Vi tính,22,1876,0.011727078891257996
+Multinomial Naive Bayes,Đời sống,Pháp luật,17,1876,0.00906183368869936
+Multinomial Naive Bayes,Đời sống,Thế giới,15,1876,0.007995735607675906
+Multinomial Naive Bayes,Đời sống,Kinh doanh,8,1876,0.0042643923240938165
+Multinomial Naive Bayes,Đời sống,Thể thao,1,1876,0.0005330490405117271
+PhoBERT,Đời sống,Chính trị - Xã hội,362,1876,0.1929637526652452
+PhoBERT,Đời sống,Văn hóa,322,1876,0.17164179104477612
+PhoBERT,Đời sống,Sức khỏe,121,1876,0.06449893390191898
+PhoBERT,Đời sống,Khoa học,120,1876,0.06396588486140725
+PhoBERT,Đời sống,Thế giới,95,1876,0.05063965884861407
+PhoBERT,Đời sống,Kinh doanh,35,1876,0.018656716417910446
+PhoBERT,Đời sống,Vi tính,30,1876,0.015991471215351813
+PhoBERT,Đời sống,Pháp luật,29,1876,0.015458422174840085
+PhoBERT,Đời sống,Thể thao,22,1876,0.011727078891257996

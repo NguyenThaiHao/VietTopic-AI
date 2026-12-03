@@ -1,0 +1,339 @@
+
+{% extends "base.html" %}
+
+{% block title %}Phân loại hàng loạt{% endblock %}
+{% block breadcrumb %}Phân loại hàng loạt{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1>Phân loại hàng loạt</h1>
+    <p>
+        Tự động phân loại nhiều bài đăng tiếng Việt
+        từ tập dữ liệu CSV bằng mô hình AI.
+    </p>
+</section>
+
+<section class="card mb-3">
+
+    <div class="card-header">
+        <div>
+            <h2>
+                <i class="bi bi-cloud-upload"></i>
+                Tải dữ liệu
+            </h2>
+            <p>Chọn file CSV chứa nội dung cần phân loại.</p>
+        </div>
+
+        <button type="button"
+                id="download-sample"
+                class="btn btn-outline">
+            <i class="bi bi-download"></i>
+            Tải file mẫu
+        </button>
+    </div>
+
+    <div class="card-body">
+
+        <form id="batch-form">
+
+            <div class="batch-upload">
+
+                <i class="bi bi-file-earmark-spreadsheet"></i>
+
+                <h3>Chọn file dữ liệu CSV</h3>
+
+                <p>
+                    Định dạng UTF-8, tối đa 5 MB.
+                    Phân loại tối đa 100 dòng mỗi lần.
+                </p>
+
+                <input type="file"
+                       id="batch-file"
+                       accept=".csv,text/csv"
+                       required>
+
+                <div id="batch-file-info"
+                     class="form-hint"></div>
+
+            </div>
+
+            <div id="batch-options" class="hidden">
+
+                <div class="two-columns">
+
+                    <div class="form-group">
+                        <label class="form-label"
+                               for="batch-column">
+                            Cột chứa nội dung
+                        </label>
+
+                        <select id="batch-column"
+                                class="form-control">
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label"
+                               for="batch-model">
+                            Mô hình phân loại
+                        </label>
+
+                        <select id="batch-model"
+                                class="form-control">
+
+                            <option value="linear_svm">
+                                Linear SVM
+                            </option>
+
+                            <option value="logistic_regression">
+                                Logistic Regression
+                            </option>
+
+                            <option value="naive_bayes">
+                                Multinomial Naive Bayes
+                            </option>
+
+                            <option value="phobert">
+                                PhoBERT
+                            </option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox"
+                               id="batch-save"
+                               checked>
+                        Lưu kết quả vào lịch sử
+                    </label>
+                </div>
+
+                <div id="batch-data-info"
+                     class="prediction-note"></div>
+
+                <div class="button-group mt-3">
+
+                    <button type="submit"
+                            id="batch-submit"
+                            class="btn btn-primary">
+
+                        <i class="bi bi-stars"></i>
+                        Bắt đầu phân loại hàng loạt
+
+                    </button>
+
+                    <button type="button"
+                            id="batch-clear"
+                            class="btn btn-outline">
+
+                        <i class="bi bi-eraser"></i>
+                        Xóa dữ liệu
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- XEM TRƯỚC DỮ LIỆU -->
+
+<section id="batch-preview" class="card hidden mb-3">
+
+    <div class="card-header">
+        <div>
+            <h2>
+                <i class="bi bi-table"></i>
+                Xem trước dữ liệu
+            </h2>
+            <p>Hiển thị tối đa 5 dòng đầu tiên.</p>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead id="batch-preview-head"></thead>
+            <tbody id="batch-preview-body"></tbody>
+        </table>
+    </div>
+
+</section>
+
+<!-- KẾT QUẢ PHÂN LOẠI -->
+
+<div id="batch-result" class="hidden">
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+
+            <div class="stat-icon icon-blue">
+                <i class="bi bi-files"></i>
+            </div>
+
+            <div class="stat-value" id="batch-total">0</div>
+            <div class="stat-label">Tổng văn bản</div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-icon icon-green">
+                <i class="bi bi-check-circle"></i>
+            </div>
+
+            <div class="stat-value" id="batch-success">0</div>
+            <div class="stat-label">Thành công</div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-icon icon-orange">
+                <i class="bi bi-exclamation-circle"></i>
+            </div>
+
+            <div class="stat-value" id="batch-failed">0</div>
+            <div class="stat-label">Thất bại</div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-icon icon-purple">
+                <i class="bi bi-stopwatch"></i>
+            </div>
+
+            <div class="stat-value" id="batch-time">—</div>
+            <div class="stat-label">Tổng thời gian xử lý</div>
+
+        </div>
+
+    </section>
+
+    <!-- BIỂU ĐỒ -->
+
+    <section class="card mb-3">
+
+        <div class="card-header">
+            <div>
+                <h2>Phân bố chủ đề</h2>
+                <p>
+                    Thống kê các văn bản được phân loại thành công.
+                </p>
+            </div>
+        </div>
+
+        <div class="card-body">
+
+            <div class="chart-container">
+                <canvas id="batch-chart"></canvas>
+            </div>
+
+            <div id="batch-chart-note"
+                 class="prediction-note"></div>
+
+        </div>
+
+    </section>
+
+    <!-- BẢNG KẾT QUẢ -->
+
+    <section class="card mb-3">
+
+        <div class="card-header">
+
+            <div>
+                <h2>Kết quả phân loại chi tiết</h2>
+                <p id="batch-result-description"></p>
+            </div>
+
+            <button type="button"
+                    id="batch-export"
+                    class="btn btn-primary">
+
+                <i class="bi bi-download"></i>
+                Xuất CSV
+
+            </button>
+
+        </div>
+
+        <div class="table-wrapper">
+
+            <table class="data-table">
+
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Nội dung</th>
+                        <th>Chủ đề</th>
+                        <th>Điểm dự đoán</th>
+                        <th>Thời gian</th>
+                        <th>Trạng thái</th>
+                    </tr>
+                </thead>
+
+                <tbody id="batch-table-body"></tbody>
+
+            </table>
+
+        </div>
+
+        <div class="card-body">
+
+            <div id="batch-history-notice"
+                 class="prediction-note"></div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<section class="card mt-3">
+
+    <div class="card-header">
+        <h2>
+            <i class="bi bi-info-circle"></i>
+            Lưu ý sử dụng
+        </h2>
+    </div>
+
+    <div class="card-body">
+
+        <p class="text-muted">
+            File CSV phải có dòng tiêu đề.
+            Mỗi dòng tương ứng với một văn bản.
+            Hệ thống xử lý tối đa 100 văn bản mỗi lần.
+            Điểm quyết định của Linear SVM không phải
+            xác suất phần trăm.
+        </p>
+
+        <p class="text-muted mt-3">
+            Các mô hình được huấn luyện trên VNTC.
+            Hiệu năng trên dữ liệu mạng xã hội thực tế
+            chưa được đánh giá độc lập.
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script src="{{ url_for('static', filename='js/batch.js') }}">
+</script>
+
+{% endblock %}

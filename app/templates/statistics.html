@@ -1,0 +1,168 @@
+
+{% extends "base.html" %}
+{% block title %}Thống kê hệ thống{% endblock %}
+{% block breadcrumb %}Thống kê{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1>Thống kê hệ thống</h1>
+    <p>Phân tích hoạt động phân loại chủ đề tiếng Việt.</p>
+</section>
+
+<section class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-icon icon-blue">
+            <i class="bi bi-files"></i>
+        </div>
+        <div class="stat-value" id="stat-predictions">—</div>
+        <div class="stat-label">Tổng lượt phân loại</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-green">
+            <i class="bi bi-activity"></i>
+        </div>
+        <div class="stat-value" id="stat-requests">—</div>
+        <div class="stat-label">Tổng yêu cầu xử lý</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-purple">
+            <i class="bi bi-cpu"></i>
+        </div>
+        <div class="stat-value" id="stat-models">—</div>
+        <div class="stat-label">Mô hình đã sử dụng</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon icon-orange">
+            <i class="bi bi-stopwatch"></i>
+        </div>
+        <div class="stat-value" id="stat-time">—</div>
+        <div class="stat-label">Thời gian xử lý trung bình</div>
+    </div>
+</section>
+
+<section class="card mb-3">
+    <div class="card-header">
+        <div>
+            <h2>Tổng quan dữ liệu</h2>
+            <p id="stat-update">Đang tải dữ liệu...</p>
+        </div>
+        <button id="stat-refresh" class="btn btn-primary">
+            <i class="bi bi-arrow-clockwise"></i>
+            Làm mới thống kê
+        </button>
+    </div>
+    <div class="card-body">
+        <p id="stat-summary"></p>
+    </div>
+</section>
+
+<section class="statistics-grid">
+
+    <div class="card">
+        <div class="card-header">
+            <div>
+                <h2>Phân bố chủ đề</h2>
+                <p>Số lượt phân loại theo 10 chủ đề.</p>
+            </div>
+        </div>
+        <div class="card-body">
+            <div class="statistics-chart">
+                <canvas id="topic-chart"></canvas>
+            </div>
+            <p id="topic-note" class="prediction-note"></p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <div>
+                <h2>Sử dụng mô hình AI</h2>
+                <p>Phân bố lượt sử dụng các mô hình.</p>
+            </div>
+        </div>
+        <div class="card-body">
+            <div class="statistics-chart">
+                <canvas id="model-chart"></canvas>
+            </div>
+            <p id="model-note" class="prediction-note"></p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <div>
+                <h2>Hoạt động 7 ngày gần nhất</h2>
+                <p>Số lượt phân loại theo ngày.</p>
+            </div>
+        </div>
+        <div class="card-body">
+            <div class="statistics-chart">
+                <canvas id="daily-chart"></canvas>
+            </div>
+            <p id="daily-note" class="prediction-note"></p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <div>
+                <h2>Hình thức phân loại</h2>
+                <p>Phân loại đơn, so sánh và hàng loạt.</p>
+            </div>
+        </div>
+        <div class="card-body">
+            <div class="statistics-chart">
+                <canvas id="mode-chart"></canvas>
+            </div>
+            <p id="mode-note" class="prediction-note"></p>
+        </div>
+    </div>
+
+</section>
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>Thống kê chi tiết theo chủ đề</h2>
+    </div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>STT</th>
+                    <th>Chủ đề</th>
+                    <th>Số lượt phân loại</th>
+                    <th>Tỷ lệ</th>
+                </tr>
+            </thead>
+            <tbody id="topic-statistics-body"></tbody>
+        </table>
+    </div>
+</section>
+
+<section class="card mt-3">
+    <div class="card-header">
+        <h2>Lưu ý về số liệu</h2>
+    </div>
+    <div class="card-body">
+        <p class="text-muted">
+            Số liệu được tổng hợp từ lịch sử phân loại
+            đã lưu trong SQLite. Các kết quả không lưu
+            vào lịch sử sẽ không được thống kê.
+        </p>
+        <p class="text-muted mt-3">
+            Một yêu cầu so sánh 4 mô hình có thể tạo ra
+            4 lượt phân loại. Tỷ lệ phân bố chủ đề không
+            phải độ chính xác của mô hình AI.
+        </p>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/statistics.js') }}"></script>
+{% endblock %}

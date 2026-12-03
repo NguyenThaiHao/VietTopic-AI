@@ -1,0 +1,15 @@
+﻿File,Exists,Size_KB,Status
+final_4_models_comparison.csv,True,0.66,OK
+final_4_models_validation.csv,True,0.52,OK
+phobert_verified_test_metrics.csv,True,0.25,OK
+final_class_comparison.csv,True,4.87,OK
+final_class_f1_comparison.csv,True,0.9,OK
+final_class_error_comparison.csv,True,0.93,OK
+final_validation_test_comparison.csv,True,0.63,OK
+selected_model_info.json,True,1.42,OK
+final_experiment_summary.txt,True,1.41,OK
+final_4_models_comparison.png,True,189.28,OK
+final_4_models_heatmap.png,True,202.7,OK
+final_class_f1_heatmap.png,True,319.38,OK
+final_class_error_heatmap.png,True,295.38,OK
+final_validation_test_f1_comparison.png,True,158.95,OK

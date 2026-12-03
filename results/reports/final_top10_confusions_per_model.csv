@@ -1,0 +1,41 @@
+﻿Model,True_Topic,Predicted_Topic,Count,True_Topic_Support,Confusion_Rate
+Multinomial Naive Bayes,Kinh doanh,Chính trị - Xã hội,374,4769,0.07842314950723422
+PhoBERT,Đời sống,Chính trị - Xã hội,362,1876,0.1929637526652452
+PhoBERT,Đời sống,Văn hóa,322,1876,0.17164179104477612
+Multinomial Naive Bayes,Đời sống,Văn hóa,306,1876,0.1631130063965885
+Logistic Regression,Kinh doanh,Chính trị - Xã hội,272,4769,0.05703501782344307
+Linear SVM,Kinh doanh,Chính trị - Xã hội,252,4769,0.052841266512895786
+Linear SVM,Đời sống,Văn hóa,249,1876,0.13272921108742003
+Logistic Regression,Đời sống,Văn hóa,246,1876,0.13113006396588486
+PhoBERT,Kinh doanh,Chính trị - Xã hội,239,4769,0.05011532816104005
+Multinomial Naive Bayes,Pháp luật,Chính trị - Xã hội,205,3655,0.0560875512995896
+Multinomial Naive Bayes,Chính trị - Xã hội,Kinh doanh,188,7236,0.025981205085682697
+Multinomial Naive Bayes,Chính trị - Xã hội,Pháp luật,187,7236,0.02584300718629077
+PhoBERT,Chính trị - Xã hội,Pháp luật,187,7236,0.02584300718629077
+Logistic Regression,Pháp luật,Chính trị - Xã hội,177,3655,0.048426812585499315
+PhoBERT,Chính trị - Xã hội,Kinh doanh,171,7236,0.0236318407960199
+PhoBERT,Pháp luật,Chính trị - Xã hội,171,3655,0.046785225718194254
+Multinomial Naive Bayes,Văn hóa,Chính trị - Xã hội,163,5233,0.031148480794955094
+Linear SVM,Pháp luật,Chính trị - Xã hội,162,3655,0.04432284541723666
+Multinomial Naive Bayes,Sức khỏe,Chính trị - Xã hội,158,5224,0.03024502297090352
+Multinomial Naive Bayes,Chính trị - Xã hội,Đời sống,151,7236,0.020867882808181314
+Linear SVM,Chính trị - Xã hội,Pháp luật,146,7236,0.020176893311221668
+PhoBERT,Kinh doanh,Vi tính,145,4769,0.030404697001467813
+Linear SVM,Đời sống,Chính trị - Xã hội,140,1876,0.07462686567164178
+Multinomial Naive Bayes,Vi tính,Chính trị - Xã hội,137,4321,0.031705623698218006
+Logistic Regression,Chính trị - Xã hội,Pháp luật,136,7236,0.018794914317302378
+Logistic Regression,Đời sống,Chính trị - Xã hội,129,1876,0.06876332622601279
+PhoBERT,Đời sống,Sức khỏe,121,1876,0.06449893390191898
+PhoBERT,Chính trị - Xã hội,Sức khỏe,120,7236,0.01658374792703151
+PhoBERT,Đời sống,Khoa học,120,1876,0.06396588486140725
+Logistic Regression,Văn hóa,Chính trị - Xã hội,114,5233,0.021784827059048346
+Multinomial Naive Bayes,Kinh doanh,Vi tính,111,4769,0.023275319773537428
+Linear SVM,Kinh doanh,Vi tính,109,4769,0.022855944642482702
+Linear SVM,Chính trị - Xã hội,Sức khỏe,106,7236,0.014648977335544499
+Linear SVM,Văn hóa,Chính trị - Xã hội,105,5233,0.02006497229122874
+Linear SVM,Chính trị - Xã hội,Kinh doanh,94,7236,0.012990602542841349
+Logistic Regression,Kinh doanh,Vi tính,89,4769,0.018662193331935417
+Logistic Regression,Chính trị - Xã hội,Kinh doanh,85,7236,0.011746821448313986
+Logistic Regression,Chính trị - Xã hội,Sức khỏe,83,7236,0.011470425649530127
+Logistic Regression,Thế giới,Chính trị - Xã hội,77,6581,0.011700349490958821
+Linear SVM,Khoa học,Sức khỏe,73,1832,0.039847161572052404

@@ -1,0 +1,3 @@
+﻿Model,C,Accuracy,F1_Macro
+Logistic Regression Baseline,1.0,0.9224598930481284,0.9199874117401775
+Logistic Regression Optimized,10.0,0.9321152703505645,0.9297806406319818

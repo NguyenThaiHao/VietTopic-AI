@@ -1,0 +1,4 @@
+﻿Dataset,Documents,Classes,Missing_values,Empty_texts,Duplicate_clean_text,Duplicate_segmented_text,Original_data_preserved,Mean_words,Median_words,Min_words,Max_words
+Train,26928,10,0,0,0,0,True,424.53,316.0,39,14813
+Validation,6732,10,0,0,0,0,True,423.86,310.0,43,7902
+Test,46788,10,0,0,0,0,True,445.54,342.0,6,11033
