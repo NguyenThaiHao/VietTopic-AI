@@ -907,7 +907,7 @@ function initBatchForm() {
 
             texts: items.map(item => item.text),
 
-            model_key: modelSelect.value,
+           model_key: "logistic_regression",
 
             top_k: 5,
 

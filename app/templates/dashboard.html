@@ -135,32 +135,16 @@
 
                 </div>
 
-                <div class="form-group">
-
-                    <label class="form-label" for="quick-model">
-                        Mô hình phân loại
-                    </label>
-
+                <div hidden>
                     <select class="form-control" id="quick-model">
-
-                        <option value="linear_svm">
-                            Linear SVM
-                        </option>
-
-                        <option value="logistic_regression">
-                            Logistic Regression
-                        </option>
-
-                        <option value="naive_bayes">
-                            Multinomial Naive Bayes
-                        </option>
-
-                        <option value="phobert">
-                            PhoBERT
-                        </option>
-
+                        <option value="logistic_regression" selected>Logistic Regression</option>
                     </select>
+                </div>
 
+                <div class="form-group" style="padding:16px; border:1px solid #bfdbfe; background:#eff6ff; border-radius:12px;">
+                    <strong style="color:#1e40af;"><i class="bi bi-cpu"></i> Mô hình AI tự động</strong>
+                    <p style="margin:5px 0; color:#334155;">Logistic Regression</p>
+                    <p style="margin:0; color:#64748b; font-size:12px;">Accuracy: 93,37% | F1-Macro: 91,76% trên tập kiểm thử VNTC.</p>
                 </div>
 
                 <div class="form-group">

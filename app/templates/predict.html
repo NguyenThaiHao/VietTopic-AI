@@ -1,4 +1,3 @@
-
 {% extends "base.html" %}
 
 {% block title %}Phân loại văn bản{% endblock %}
@@ -10,7 +9,7 @@
     <h1>Phân loại văn bản</h1>
     <p>
         Phân tích và xác định chủ đề bài đăng tiếng Việt
-        bằng PhoBERT và học máy.
+        bằng trí tuệ nhân tạo.
     </p>
 </section>
 
@@ -26,7 +25,10 @@
                     <i class="bi bi-file-earmark-text"></i>
                     Nội dung phân loại
                 </h2>
-                <p>Nhập văn bản và lựa chọn mô hình AI.</p>
+                <p>
+                    Nhập văn bản để hệ thống tự động
+                    phân loại chủ đề.
+                </p>
             </div>
         </div>
 
@@ -62,30 +64,14 @@
 
                 </div>
 
-                <div class="form-group">
+                <!-- MÔ HÌNH AI CỐ ĐỊNH -->
 
-                    <label class="form-label" for="predict-model">
-                        Mô hình phân loại
-                    </label>
+                <div hidden>
 
                     <select id="predict-model" class="form-control">
-
-                        <option value="linear_svm">
-                            Linear SVM
-                        </option>
-
-                        <option value="logistic_regression">
+                        <option value="logistic_regression" selected>
                             Logistic Regression
                         </option>
-
-                        <option value="naive_bayes">
-                            Multinomial Naive Bayes
-                        </option>
-
-                        <option value="phobert">
-                            PhoBERT
-                        </option>
-
                     </select>
 
                     <div id="model-description"
@@ -93,6 +79,67 @@
                     </div>
 
                 </div>
+
+                <!-- THÔNG TIN MÔ HÌNH -->
+
+                <div class="form-group">
+
+                    <div style="
+                        padding: 16px;
+                        border: 1px solid #bfdbfe;
+                        background: #eff6ff;
+                        border-radius: 12px;
+                        display: flex;
+                        align-items: center;
+                        gap: 14px;
+                    ">
+
+                        <div style="
+                            width: 44px;
+                            height: 44px;
+                            flex-shrink: 0;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            background: #dbeafe;
+                            color: #2563eb;
+                            border-radius: 10px;
+                            font-size: 23px;
+                        ">
+                            <i class="bi bi-cpu"></i>
+                        </div>
+
+                        <div>
+
+                            <strong style="color: #1e40af;">
+                                Mô hình AI tự động
+                            </strong>
+
+                            <p style="
+                                margin: 5px 0;
+                                color: #334155;
+                                font-size: 14px;
+                            ">
+                                Logistic Regression
+                            </p>
+
+                            <p style="
+                                margin: 0;
+                                color: #64748b;
+                                font-size: 12px;
+                            ">
+                                Accuracy: 93,37% |
+                                F1-Macro: 91,76%
+                                trên tập kiểm thử VNTC.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SỐ CHỦ ĐỀ HIỂN THỊ -->
 
                 <div class="form-group">
 
@@ -161,7 +208,8 @@
                     <i class="bi bi-clipboard-data"></i>
                     Kết quả phân loại
                 </h2>
-                <p>Kết quả dự đoán từ mô hình đã chọn.</p>
+
+                <p>Kết quả dự đoán tự động từ mô hình AI.</p>
             </div>
 
             <button id="copy-result"
@@ -351,7 +399,8 @@
 
         <p class="text-muted">
             Hệ thống phân loại văn bản theo 10 nhóm chủ đề.
-            Các mô hình được huấn luyện và đánh giá trên
+            Logistic Regression được lựa chọn để triển khai
+            dựa trên kết quả đánh giá thực nghiệm trên
             bộ dữ liệu VNTC.
             Kết quả dự đoán trên bài đăng mạng xã hội
             mang tính tham khảo và chưa được xác nhận

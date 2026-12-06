@@ -1,4 +1,3 @@
-
 {% extends "base.html" %}
 
 {% block title %}Phân loại hàng loạt{% endblock %}
@@ -60,56 +59,112 @@
 
             <div id="batch-options" class="hidden">
 
-                <div class="two-columns">
+                <!-- CỘT CHỨA NỘI DUNG -->
 
-                    <div class="form-group">
-                        <label class="form-label"
-                               for="batch-column">
-                            Cột chứa nội dung
-                        </label>
+                <div class="form-group">
 
-                        <select id="batch-column"
-                                class="form-control">
-                        </select>
-                    </div>
+                    <label class="form-label"
+                           for="batch-column">
+                        Cột chứa nội dung
+                    </label>
 
-                    <div class="form-group">
-                        <label class="form-label"
-                               for="batch-model">
-                            Mô hình phân loại
-                        </label>
+                    <select id="batch-column"
+                            class="form-control">
+                    </select>
 
-                        <select id="batch-model"
-                                class="form-control">
+                </div>
 
-                            <option value="linear_svm">
-                                Linear SVM
-                            </option>
+                <!-- MÔ HÌNH AI CỐ ĐỊNH -->
 
-                            <option value="logistic_regression">
+                <div hidden>
+
+                    <select id="batch-model"
+                            class="form-control">
+
+                        <option value="logistic_regression"
+                                selected>
+                            Logistic Regression
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- THÔNG TIN MÔ HÌNH -->
+
+                <div class="form-group">
+
+                    <div style="
+                        padding: 16px;
+                        border: 1px solid #bfdbfe;
+                        background: #eff6ff;
+                        border-radius: 12px;
+                        display: flex;
+                        align-items: center;
+                        gap: 14px;
+                    ">
+
+                        <div style="
+                            width: 44px;
+                            height: 44px;
+                            flex-shrink: 0;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            background: #dbeafe;
+                            color: #2563eb;
+                            border-radius: 10px;
+                            font-size: 23px;
+                        ">
+
+                            <i class="bi bi-cpu"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong style="color: #1e40af;">
+                                Mô hình AI tự động
+                            </strong>
+
+                            <p style="
+                                margin: 5px 0;
+                                color: #334155;
+                                font-size: 14px;
+                            ">
                                 Logistic Regression
-                            </option>
+                            </p>
 
-                            <option value="naive_bayes">
-                                Multinomial Naive Bayes
-                            </option>
+                            <p style="
+                                margin: 0;
+                                color: #64748b;
+                                font-size: 12px;
+                            ">
+                                Accuracy: 93,37% |
+                                F1-Macro: 91,76%
+                                trên tập kiểm thử VNTC.
+                            </p>
 
-                            <option value="phobert">
-                                PhoBERT
-                            </option>
+                        </div>
 
-                        </select>
                     </div>
 
                 </div>
 
+                <!-- LƯU LỊCH SỬ -->
+
                 <div class="form-group">
+
                     <label class="checkbox-label">
+
                         <input type="checkbox"
                                id="batch-save"
                                checked>
+
                         Lưu kết quả vào lịch sử
+
                     </label>
+
                 </div>
 
                 <div id="batch-data-info"
@@ -150,20 +205,30 @@
 <section id="batch-preview" class="card hidden mb-3">
 
     <div class="card-header">
+
         <div>
+
             <h2>
                 <i class="bi bi-table"></i>
                 Xem trước dữ liệu
             </h2>
+
             <p>Hiển thị tối đa 5 dòng đầu tiên.</p>
+
         </div>
+
     </div>
 
     <div class="table-wrapper">
+
         <table class="data-table">
+
             <thead id="batch-preview-head"></thead>
+
             <tbody id="batch-preview-body"></tbody>
+
         </table>
+
     </div>
 
 </section>
@@ -181,6 +246,7 @@
             </div>
 
             <div class="stat-value" id="batch-total">0</div>
+
             <div class="stat-label">Tổng văn bản</div>
 
         </div>
@@ -192,6 +258,7 @@
             </div>
 
             <div class="stat-value" id="batch-success">0</div>
+
             <div class="stat-label">Thành công</div>
 
         </div>
@@ -203,6 +270,7 @@
             </div>
 
             <div class="stat-value" id="batch-failed">0</div>
+
             <div class="stat-label">Thất bại</div>
 
         </div>
@@ -214,7 +282,10 @@
             </div>
 
             <div class="stat-value" id="batch-time">—</div>
-            <div class="stat-label">Tổng thời gian xử lý</div>
+
+            <div class="stat-label">
+                Tổng thời gian xử lý
+            </div>
 
         </div>
 
@@ -225,18 +296,25 @@
     <section class="card mb-3">
 
         <div class="card-header">
+
             <div>
+
                 <h2>Phân bố chủ đề</h2>
+
                 <p>
                     Thống kê các văn bản được phân loại thành công.
                 </p>
+
             </div>
+
         </div>
 
         <div class="card-body">
 
             <div class="chart-container">
+
                 <canvas id="batch-chart"></canvas>
+
             </div>
 
             <div id="batch-chart-note"
@@ -253,8 +331,11 @@
         <div class="card-header">
 
             <div>
+
                 <h2>Kết quả phân loại chi tiết</h2>
+
                 <p id="batch-result-description"></p>
+
             </div>
 
             <button type="button"
@@ -273,14 +354,23 @@
             <table class="data-table">
 
                 <thead>
+
                     <tr>
+
                         <th>STT</th>
+
                         <th>Nội dung</th>
+
                         <th>Chủ đề</th>
-                        <th>Điểm dự đoán</th>
+
+                        <th>Xác suất dự đoán</th>
+
                         <th>Thời gian</th>
+
                         <th>Trạng thái</th>
+
                     </tr>
+
                 </thead>
 
                 <tbody id="batch-table-body"></tbody>
@@ -300,29 +390,45 @@
 
 </div>
 
+<!-- LƯU Ý SỬ DỤNG -->
+
 <section class="card mt-3">
 
     <div class="card-header">
+
         <h2>
             <i class="bi bi-info-circle"></i>
             Lưu ý sử dụng
         </h2>
+
     </div>
 
     <div class="card-body">
 
         <p class="text-muted">
+
             File CSV phải có dòng tiêu đề.
             Mỗi dòng tương ứng với một văn bản.
-            Hệ thống xử lý tối đa 100 văn bản mỗi lần.
-            Điểm quyết định của Linear SVM không phải
-            xác suất phần trăm.
+            Hệ thống xử lý tối đa 100 văn bản mỗi lần
+            bằng mô hình Logistic Regression.
+
         </p>
 
         <p class="text-muted mt-3">
-            Các mô hình được huấn luyện trên VNTC.
+
+            Xác suất dự đoán là giá trị do mô hình
+            ước lượng, không đảm bảo kết quả phân loại
+            luôn chính xác.
+
+        </p>
+
+        <p class="text-muted mt-3">
+
+            Mô hình được lựa chọn dựa trên kết quả
+            thực nghiệm của bộ dữ liệu VNTC.
             Hiệu năng trên dữ liệu mạng xã hội thực tế
             chưa được đánh giá độc lập.
+
         </p>
 
     </div>

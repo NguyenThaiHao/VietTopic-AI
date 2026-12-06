@@ -543,7 +543,7 @@ function initPredictionForm() {
 
             text: text,
 
-            model_key: modelSelect.value,
+           model_key: "logistic_regression",
 
             top_k: Number(topKSelect.value),
 

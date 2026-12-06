@@ -202,7 +202,7 @@ def predict_text():
 
     model_key = data.get(
         "model_key",
-        "linear_svm"
+        "logistic_regression"
     )
 
     if not isinstance(model_key, str):
