@@ -396,9 +396,6 @@ Các script hỗ trợ và hướng dẫn chạy nằm trong
 .\demo_video\run_demo.ps1
 ```
 
-Bản video có thuyết minh được giữ riêng trên máy tính và không được đưa lên
-GitHub.
-
 ---
 
 VietTopic AI - Vietnamese Topic Classification System

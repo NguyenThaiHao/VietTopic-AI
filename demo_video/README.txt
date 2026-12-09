@@ -14,20 +14,10 @@ Script sẽ:
 Video đầu ra:
   E:\VIETTOPIC_FINAL\VietTopic_AI_Demo.mp4
 
-Thêm thuyết minh:
-  .\.venv\Scripts\python.exe .\demo_video\add_voiceover.py
-
-Lệnh trên dùng Edge-TTS (giọng nam vi-VN-NamMinhNeural), tạo phụ đề tiếng Việt
-đồng bộ theo câu, thêm nhạc nền không lời tự tổng hợp và ghép bằng FFmpeg.
-Video mới được lưu tại:
-  E:\VIETTOPIC_FINAL\VietTopic_AI_Demo_With_Voice.mp4
-Video demo gốc không bị thay đổi. Cần kết nối Internet để Edge-TTS hoạt động.
-
 Yêu cầu: môi trường .venv của dự án, Chromium Playwright và imageio-ffmpeg.
 Nếu chưa cài trong .venv:
   .\.venv\Scripts\python.exe -m pip install playwright imageio-ffmpeg
   .\.venv\Scripts\python.exe -m playwright install chromium
-Yêu cầu lồng tiếng: edge-tts (cài bằng `.\.venv\Scripts\python.exe -m pip install edge-tts`).
 
 Ghi chú nội dung: văn bản demo được lấy từ tập test VNTC đã có trong dự án.
 Các chỉ số trên trang Kết quả thực nghiệm là số liệu của VNTC; chúng không
