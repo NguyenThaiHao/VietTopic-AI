@@ -381,25 +381,23 @@ Kiểm thử tương tác trên trình duyệt được thực hiện riêng.
 
 ## 17. Video demo
 
-Video demo website VietTopic AI có thuyết minh tiếng Việt, phụ đề đồng bộ
-và nhạc nền nhẹ:
+Video demo website VietTopic AI, bản không có thuyết minh:
 
-[Xem hoặc tải video MP4](demo_video/VietTopic_AI_Demo_With_Voice.mp4)
+[Xem hoặc tải video MP4](demo_video/VietTopic_AI_Demo.mp4)
 
 Video được ghi bằng Playwright ở độ phân giải Full HD 1920x1080. Nội dung
 phân loại dùng dữ liệu VNTC có trong dự án; kết quả đánh giá được lấy từ
 các chỉ số thực nghiệm của hệ thống.
 
-Các script hỗ trợ và hướng dẫn chạy nằm trong thư mục
-[demo_video](demo_video/README.txt). Để tạo lại video trên Windows:
+Các script hỗ trợ và hướng dẫn chạy nằm trong
+[demo_video/README.txt](demo_video/README.txt). Để tạo lại video trên Windows:
 
 ```powershell
 .\demo_video\run_demo.ps1
-.\.venv\Scripts\python.exe .\demo_video\add_voiceover.py
 ```
 
-Video demo gốc và bản có thuyết minh là các tệp riêng biệt; việc tạo bản có
-thuyết minh không ghi đè video gốc.
+Bản video có thuyết minh được giữ riêng trên máy tính và không được đưa lên
+GitHub.
 
 ---
 

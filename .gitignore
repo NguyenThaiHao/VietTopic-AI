@@ -113,3 +113,6 @@ dist/
 # Vim temporary files
 *.swp
 *.swo
+
+# Keep the locally generated voice-over demo out of Git
+/demo_video/VietTopic_AI_Demo_With_Voice.mp4
